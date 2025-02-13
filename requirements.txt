@@ -1,0 +1,2 @@
+run this in the command line:
+pip install flask flask-mysql flask-bcrypt flask-session
