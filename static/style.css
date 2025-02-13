@@ -1,6 +1,6 @@
 @font-face {
     font-family: 'CustomFont';
-    src: url('data/font/SquareAntiqua-Book.ttf') format('truetype');
+    src: url('../data/font/SquareAntiqua-Book.ttf') format('truetype');
 }
 
 body {
