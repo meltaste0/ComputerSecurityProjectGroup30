@@ -1,21 +1,20 @@
 @font-face {
     font-family: 'CustomFont';
-    src: url('../data/font/SquareAntiqua-Book.ttf') format('truetype');
+    src: url('../static/font/SquareAntiqua-Book.ttf') format('truetype');
 }
 
 body {
     font-family: 'CustomFont', sans-serif;
     background-color: #374A67;
-    background-image: url('../data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png');
+    background-image: url('../static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png');
     background-repeat: repeat; 
     background-size: 90px; 
     background-position: center; 
     color: white;
     text-align: center;
-    
 }
 
-#backBtn{
+#backBtn {
     display: block;
     width: calc(100% - 200px);
     background: #545274;
@@ -34,7 +33,7 @@ body {
     margin: auto;
     padding: 20px;
     background: #616283;
-    border-radius: px;
+    border-radius: 10px;
     margin-top: 50px;
 }
 
@@ -55,8 +54,7 @@ input {
     border: none;
     margin: 10px auto;
     cursor: pointer;
-    text-size-adjust: 300%;
-    font-size: 15px;
+    font-size: 1.2em; 
 }
 
 .btn:hover {

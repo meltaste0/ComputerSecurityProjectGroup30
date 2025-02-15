@@ -9,17 +9,17 @@
 <body>
     <div class="container">
         <h2>Sign In</h2>
-        <form id="signinForm">
+        <form id="signinForm" method="POST" action="{{ url_for('signin') }}">
             <label for="username">Username:</label>
-            <input type="text" id="username" required>
+            <input type="text" id="username" name="username" required>
             
             <label for="password">Password:</label>
-            <input type="password" id="password" required>
+            <input type="password" id="password" name="password" required>
 
             <button type="submit" class="btn">Sign In</button>
         </form>
         <p id="errorMessage"></p>
-        <a href="index.html" id="backBtn">Back to Home</a>
+        <a href="{{ url_for('home') }}" id="backBtn">Back to Home</a>
     </div>
     <script src="../static/script.js"></script>
 </body>
