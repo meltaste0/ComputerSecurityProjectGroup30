@@ -1,5 +1,6 @@
 from flask import Flask, render_template, request, redirect, url_for
 from flask_sqlalchemy import SQLAlchemy
+from sqlalchemy import text
 from werkzeug.security import generate_password_hash, check_password_hash
 from flask_migrate import Migrate
 from config import Config
@@ -70,6 +71,17 @@ def signin():
             return "Invalid username or password!"
 
     return render_template('signin.html')
+
+# Check database connection route
+@app.route('/check_db')
+def check_db():
+    try:
+        # Perform a simple query to check the database connection
+        with db.engine.connect() as connection:
+            result = connection.execute(text("SELECT 1"))
+        return "Database connection successful!"
+    except Exception as e:
+        return f"Database connection failed: {e}"
 
 if __name__ == '__main__':
     app.run(debug=True)

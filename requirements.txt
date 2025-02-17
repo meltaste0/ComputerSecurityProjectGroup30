@@ -1,2 +1,3 @@
-run this in the command line:
 pip install flask flask-mysql flask-bcrypt flask-session
+pip install flask flask_sqlalchemy flask_migrate pymysql python-dotenv
+
