@@ -13,6 +13,20 @@ body {
     color: white;
     text-align: center;
 }
+.dashboard-body {
+    background-color: #9f83b1; 
+    background-image: none;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.add-entry-body {
+    background-color: #ceb9e0; 
+    background-image: none;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
 
 #backBtn {
     display: block;
@@ -36,6 +50,29 @@ body {
     border-radius: 10px;
     margin-top: 50px;
 }
+.Dashboardcontainer{
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    background: #434698;
+    border-radius: 10px;
+    margin-top: 50px;
+}
+.AddEntryContainer {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    background: #745f8d; 
+    border-radius: 10px;
+    margin-top: 50px;
+}
+textarea {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin: 10px auto;
+    height: 150px; 
+    font-family: 'CustomFont', sans-serif;
+}
 
 input {
     width: calc(100% - 20px);
@@ -55,6 +92,24 @@ input {
     margin: 10px auto;
     cursor: pointer;
     font-size: 1.2em; 
+    font-family: 'CustomFont', sans-serif;
+}
+.Dashboardbtn{
+    display: block;
+    width: calc(100% - 500px);
+    background: #1c1056;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    text-align: center;
+    border: none;
+    margin: 10px auto;
+    cursor: pointer;
+    font-size: 1.2em; 
+    
+}
+.Dashboardbtn:hover {
+    background: #cb92cf;
 }
 
 .btn:hover {
@@ -67,4 +122,11 @@ input {
 
 #errorMessage {
     color: red;
+}
+.journal-entry {
+    background: #7573d7;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    
 }
