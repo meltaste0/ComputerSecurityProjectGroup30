@@ -1,0 +1,45 @@
+2025-02-21 00:45:31,694 - WARNING -  * Debugger is active!
+2025-02-21 00:45:31,694 - INFO -  * Debugger PIN: 298-947-108
+2025-02-21 00:46:26,090 - INFO -  * Detected change in 'c:\\Users\\Lokale gebruiker\\Downloads\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 00:46:27,793 - WARNING -  * Debugger is active!
+2025-02-21 00:46:27,793 - INFO -  * Debugger PIN: 298-947-108
+2025-02-21 00:47:21,133 - INFO -  * Detected change in 'c:\\Users\\Lokale gebruiker\\Downloads\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 00:47:22,735 - WARNING -  * Debugger is active!
+2025-02-21 00:47:22,735 - INFO -  * Debugger PIN: 298-947-108
+2025-02-21 00:47:47,113 - INFO -  * Detected change in 'c:\\Users\\Lokale gebruiker\\Downloads\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 00:47:49,078 - WARNING -  * Debugger is active!
+2025-02-21 00:47:49,086 - INFO -  * Debugger PIN: 298-947-108
+2025-02-21 00:49:00,391 - INFO - 127.0.0.1 - - [21/Feb/2025 00:49:00] "GET / HTTP/1.1" 200 -
+2025-02-21 00:49:00,532 - INFO - 127.0.0.1 - - [21/Feb/2025 00:49:00] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 00:49:00,539 - INFO - 127.0.0.1 - - [21/Feb/2025 00:49:00] "[36mGET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1[0m" 304 -
+2025-02-21 00:49:00,547 - INFO - 127.0.0.1 - - [21/Feb/2025 00:49:00] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-02-21 00:49:05,550 - INFO - 127.0.0.1 - - [21/Feb/2025 00:49:05] "GET /signin HTTP/1.1" 200 -
+2025-02-21 00:49:05,607 - INFO - 127.0.0.1 - - [21/Feb/2025 00:49:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 00:49:05,623 - INFO - 127.0.0.1 - - [21/Feb/2025 00:49:05] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 00:49:09,844 - INFO - User Hello attempted to login with password: Hi
+2025-02-21 00:49:10,008 - INFO - 127.0.0.1 - - [21/Feb/2025 00:49:10] "[32mPOST /signin HTTP/1.1[0m" 302 -
+2025-02-21 00:49:10,023 - INFO - 127.0.0.1 - - [21/Feb/2025 00:49:10] "GET /dashboard HTTP/1.1" 200 -
+2025-02-21 00:49:10,170 - INFO - 127.0.0.1 - - [21/Feb/2025 00:49:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 00:52:19,974 - INFO -  * Detected change in 'c:\\Users\\Lokale gebruiker\\Downloads\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 00:52:21,632 - WARNING -  * Debugger is active!
+2025-02-21 00:52:21,632 - INFO -  * Debugger PIN: 298-947-108
+2025-02-21 00:52:23,162 - INFO - 127.0.0.1 - - [21/Feb/2025 00:52:23] "GET /dashboard HTTP/1.1" 200 -
+2025-02-21 00:52:23,281 - INFO - 127.0.0.1 - - [21/Feb/2025 00:52:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 00:52:23,296 - INFO - 127.0.0.1 - - [21/Feb/2025 00:52:23] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-02-21 00:52:24,383 - INFO - 127.0.0.1 - - [21/Feb/2025 00:52:24] "GET /signin HTTP/1.1" 200 -
+2025-02-21 00:52:25,084 - INFO - 127.0.0.1 - - [21/Feb/2025 00:52:25] "GET /signin HTTP/1.1" 200 -
+2025-02-21 00:52:25,130 - INFO - 127.0.0.1 - - [21/Feb/2025 00:52:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 00:52:25,142 - INFO - 127.0.0.1 - - [21/Feb/2025 00:52:25] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 00:52:28,920 - INFO - 127.0.0.1 - - [21/Feb/2025 00:52:28] "GET / HTTP/1.1" 200 -
+2025-02-21 00:52:28,992 - INFO - 127.0.0.1 - - [21/Feb/2025 00:52:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 00:52:29,763 - INFO - 127.0.0.1 - - [21/Feb/2025 00:52:29] "GET / HTTP/1.1" 200 -
+2025-02-21 00:52:29,827 - INFO - 127.0.0.1 - - [21/Feb/2025 00:52:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 00:52:31,353 - INFO - 127.0.0.1 - - [21/Feb/2025 00:52:31] "GET /signin HTTP/1.1" 200 -
+2025-02-21 00:52:31,421 - INFO - 127.0.0.1 - - [21/Feb/2025 00:52:31] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 00:52:31,432 - INFO - 127.0.0.1 - - [21/Feb/2025 00:52:31] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 00:52:32,486 - INFO - User Hello attempted to login with password: Hi
+2025-02-21 00:52:32,681 - INFO - 127.0.0.1 - - [21/Feb/2025 00:52:32] "[32mPOST /signin HTTP/1.1[0m" 302 -
+2025-02-21 00:52:32,697 - INFO - 127.0.0.1 - - [21/Feb/2025 00:52:32] "GET /dashboard HTTP/1.1" 200 -
+2025-02-21 00:52:32,788 - INFO - 127.0.0.1 - - [21/Feb/2025 00:52:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 00:52:37,190 - INFO - 127.0.0.1 - - [21/Feb/2025 00:52:37] "GET /admin HTTP/1.1" 200 -
+2025-02-21 00:52:41,456 - INFO -  * Detected change in 'c:\\Users\\Lokale gebruiker\\Downloads\\ComputerSecurityProjectGroup30\\app.py', reloading

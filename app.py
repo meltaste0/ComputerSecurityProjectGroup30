@@ -5,6 +5,7 @@ from flask_login import LoginManager, UserMixin, login_user, logout_user, login_
 from werkzeug.security import generate_password_hash, check_password_hash
 from config import Config
 from models import db, User, JournalEntry
+import logging
 
 #Initialize Flask app
 app = Flask(__name__)
@@ -16,6 +17,9 @@ migrate = Migrate(app, db)
 login_manager = LoginManager()
 login_manager.init_app(app)
 login_manager.login_view = "signin"
+
+logging.basicConfig(filename='app.log', level=logging.INFO, 
+                    format='%(asctime)s - %(levelname)s - %(message)s')
 
 @login_manager.user_loader
 def load_user(user_id):
@@ -35,6 +39,8 @@ def signup():
 
         if User.query.filter_by(username=username).first():
             return "Username already exists!"
+        
+        logging.info(f"New user signup with Username: {username}, Password: {password}")
 
         new_user = User(username=username, password_hash=generate_password_hash(password))
         db.session.add(new_user)
@@ -50,6 +56,8 @@ def signin():
     if request.method == 'POST':
         username = request.form['username']
         password = request.form['password']
+
+        logging.info(f"User {username} attempted to login with password: {password}")
 
         user = User.query.filter_by(username=username).first()
 
@@ -110,6 +118,13 @@ def delete_entry(id):
     db.session.delete(entry)
     db.session.commit()
     return redirect(url_for('dashboard'))
+
+# Admin page
+@app.route('/admin')
+@login_required
+def admin_dashboard():
+    users = User.query.all()
+    return render_template('admin.html', users=users)
 
 if __name__ == '__main__':
     app.run(debug=True)
