@@ -36,7 +36,16 @@ def signup():
         if User.query.filter_by(username=username).first():
             return "Username already exists!"
 
-        new_user = User(username=username, password_hash=generate_password_hash(password))
+        # Commenting out the existing password hashing method (#T1)
+        # new_user = User(username=username, password_hash=generate_password_hash(password))
+
+        # Using bcrypt for password hashing, for improved security (#T1)
+        import bcrypt
+        hashed_password = bcrypt.hashpw(password.encode('utf-8'), bcrypt.gensalt())
+
+        # Storing the new bcrypt hashed password (#T1)
+        new_user = User(username=username, password_hash=hashed_password.decode('utf-8'))
+
         db.session.add(new_user)
         db.session.commit()
 
@@ -53,7 +62,18 @@ def signin():
 
         user = User.query.filter_by(username=username).first()
 
+        # Commenting out the existing password verification method (#T1)
+        """"
         if user and check_password_hash(user.password_hash, password):
+            login_user(user)
+            return redirect(url_for('dashboard'))
+        else:
+            flash("Invalid username or password!", "danger")
+        """
+
+        # Using bcrypt for password verification (#T1)
+        import bcrypt
+        if user and bcrypt.checkpw(password.encode('utf-8'), user.password_hash.encode('utf-8')):
             login_user(user)
             return redirect(url_for('dashboard'))
         else:
