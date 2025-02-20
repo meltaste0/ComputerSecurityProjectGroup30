@@ -5,6 +5,8 @@ from flask_login import LoginManager, UserMixin, login_user, logout_user, login_
 from werkzeug.security import generate_password_hash, check_password_hash
 from config import Config
 from models import db, User, JournalEntry
+from config import fernet  # Import the encryption object (#T4)
+
 
 #Initialize Flask app
 app = Flask(__name__)
@@ -93,19 +95,50 @@ def logout():
 @login_required
 def dashboard():
     entries = JournalEntry.query.filter_by(user_id=current_user.id).all()
-    return render_template('dashboard.html', entries=entries)
 
-#Add Journal Entry
+    # Commenting out direct passing of encrypted content (#T4)
+    """
+    return render_template('dashboard.html', entries=entries)
+    """
+
+    # Decrypting journal content before displaying (#T4)
+    decrypted_entries = []
+    for entry in entries:
+        try:
+            decrypted_content = fernet.decrypt(entry.content.encode()).decode()  # 🔹 Attempt decryption
+        except Exception:
+            decrypted_content = entry.content  # 🔹 If decryption fails, fallback to plaintext
+
+        decrypted_entries.append({
+            "id": entry.id, 
+            "title": entry.title, 
+            "content": decrypted_content,  # 🔹 Ensure decrypted or fallback content is passed
+            "timestamp": entry.timestamp
+        })
+
+    return render_template('dashboard.html', entries=decrypted_entries)  # 🔹 Pass decrypted entries
+
 @app.route('/add_entry', methods=['GET', 'POST'])
 @login_required
 def add_entry():
     if request.method == 'POST':
         title = request.form['title']
         content = request.form['content']
+
+        # Commenting out old entry (Plaintext storage) (#T4)
+        """
         entry = JournalEntry(title=title, content=content, user_id=current_user.id)
+        """
+
+        # Encrypting journal content before storing in the database (#T4)
+        encrypted_content = fernet.encrypt(content.encode()).decode()  # Decode before saving
+
+        entry = JournalEntry(title=title, content=encrypted_content, user_id=current_user.id)
+
         db.session.add(entry)
         db.session.commit()
         return redirect(url_for('dashboard'))
+
     return render_template('add_entry.html')
 
 # Edit Journal Entry
@@ -116,11 +149,22 @@ def edit_entry(id):
 
     if request.method == 'POST':
         entry.title = request.form['title']
-        entry.content = request.form['content']
+        
+        # Commenting out old content (#T4)
+        #entry.content = request.form['content']
+        
+        # Encrypting updated journal content before saving (#T4)
+        entry.content = fernet.encrypt(request.form['content'].encode())
+        
         db.session.commit()
         return redirect(url_for('dashboard'))
 
-    return render_template('edit_entry.html', entry=entry)
+    # Commenting out direct content passing (#T4)
+    # return render_template('edit_entry.html', entry=entry)
+
+    # Decrypting content before displaying in the edit form (#T4)
+    decrypted_content = fernet.decrypt(entry.content.encode()).decode()
+    return render_template('edit_entry.html', entry={"id": entry.id, "title": entry.title, "content": decrypted_content})
 
 # Delete Entry
 @app.route('/delete_entry/<int:id>')
