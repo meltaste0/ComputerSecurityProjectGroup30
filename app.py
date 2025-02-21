@@ -6,13 +6,17 @@ from werkzeug.security import generate_password_hash, check_password_hash
 from config import Config
 from models import db, User, JournalEntry
 import logging
+<<<<<<< HEAD
 import base64
+=======
+from sqlalchemy import text
+>>>>>>> 49e7eb7e0608951897fe6d164890bd94a8b404c0
 
-#Initialize Flask app
+# Initialize Flask app
 app = Flask(__name__)
 app.config.from_object(Config)
 
-#Initialize database & login manager
+# Initialize database & login manager
 db.init_app(app)
 migrate = Migrate(app, db)
 login_manager = LoginManager()
@@ -24,7 +28,7 @@ logging.basicConfig(filename='app.log', level=logging.INFO,
 
 @login_manager.user_loader
 def load_user(user_id):
-    return User.query.get(int(user_id))
+    return db.session.get(User, int(user_id))
 
 # Home Page
 @app.route('/')
@@ -59,21 +63,33 @@ def signup():
         return redirect(url_for('signin'))
 
     return render_template('signup.html')
+from sqlalchemy import text
 
-# 🔑 Signin
+#signin
+#vulnerability 3 already exists since we have no rate limiting
+#and everyone can try to sign in as many times as they want
 @app.route('/signin', methods=['GET', 'POST'])
 def signin():
     if request.method == 'POST':
         username = request.form['username']
         password = request.form['password']
 
-        logging.info(f"User {username} attempted to login with password: {password}")
+        # sql injection
+        query = text(f"SELECT * FROM User WHERE username = '{username}'")
+        #how this work is if someone were to insert as a username ' OR 1=1 --, 
+        #it would return all the users in the database
+        result = db.session.execute(query).fetchone()
 
+<<<<<<< HEAD
         user = User.query.filter_by(username=username).first()
 
         # Commenting out the secure password verification
         """
         if user and check_password_hash(user.password_hash, password):
+=======
+        if result and check_password_hash(result[2], password): 
+            user = User.query.get(result[0])  
+>>>>>>> 49e7eb7e0608951897fe6d164890bd94a8b404c0
             login_user(user)
             return redirect(url_for('dashboard'))
         else:
@@ -88,6 +104,8 @@ def signin():
             flash("Invalid username or password!", "danger")
 
     return render_template('signin.html')
+
+
 
 # Logout
 @app.route('/logout')
@@ -105,6 +123,7 @@ def dashboard():
     return render_template('dashboard.html', entries=entries)
 """
 
+<<<<<<< HEAD
 # Dashboard (Journal Entries)
 @app.route('/dashboard')
 @login_required
@@ -131,6 +150,8 @@ def dashboard():
 
     return render_template('dashboard.html', entries=decoded_entries)
 
+=======
+>>>>>>> 49e7eb7e0608951897fe6d164890bd94a8b404c0
 # Add Journal Entry
 @app.route('/add_entry', methods=['GET', 'POST'])
 @login_required
