@@ -127,3 +127,271 @@
 2025-02-21 05:55:41,410 - INFO -  * Restarting with watchdog (windowsapi)
 2025-02-21 05:55:42,990 - WARNING -  * Debugger is active!
 2025-02-21 05:55:43,006 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:29:46,314 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-21 06:29:46,316 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-21 06:29:46,326 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:29:47,373 - WARNING -  * Debugger is active!
+2025-02-21 06:29:47,382 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:30:06,867 - INFO - 127.0.0.1 - - [21/Feb/2025 06:30:06] "GET / HTTP/1.1" 200 -
+2025-02-21 06:30:06,949 - INFO - 127.0.0.1 - - [21/Feb/2025 06:30:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:30:06,963 - INFO - 127.0.0.1 - - [21/Feb/2025 06:30:06] "[36mGET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1[0m" 304 -
+2025-02-21 06:30:06,974 - INFO - 127.0.0.1 - - [21/Feb/2025 06:30:06] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-02-21 06:30:08,007 - INFO - 127.0.0.1 - - [21/Feb/2025 06:30:08] "GET /signup HTTP/1.1" 200 -
+2025-02-21 06:30:08,046 - INFO - 127.0.0.1 - - [21/Feb/2025 06:30:08] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:30:08,074 - INFO - 127.0.0.1 - - [21/Feb/2025 06:30:08] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 06:30:11,572 - INFO - 127.0.0.1 - - [21/Feb/2025 06:30:11] "POST /signup HTTP/1.1" 200 -
+2025-02-21 06:30:13,058 - INFO - 127.0.0.1 - - [21/Feb/2025 06:30:13] "GET /signup HTTP/1.1" 200 -
+2025-02-21 06:30:15,587 - INFO - 127.0.0.1 - - [21/Feb/2025 06:30:15] "GET / HTTP/1.1" 200 -
+2025-02-21 06:30:15,618 - INFO - 127.0.0.1 - - [21/Feb/2025 06:30:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:30:16,338 - INFO - 127.0.0.1 - - [21/Feb/2025 06:30:16] "GET /signin HTTP/1.1" 200 -
+2025-02-21 06:30:16,373 - INFO - 127.0.0.1 - - [21/Feb/2025 06:30:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:30:16,391 - INFO - 127.0.0.1 - - [21/Feb/2025 06:30:16] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 06:30:21,267 - INFO - User hi attempted to login with password: hi
+2025-02-21 06:30:21,277 - INFO - 127.0.0.1 - - [21/Feb/2025 06:30:21] "[35m[1mPOST /signin HTTP/1.1[0m" 500 -
+2025-02-21 06:30:21,317 - INFO - 127.0.0.1 - - [21/Feb/2025 06:30:21] "GET /signin?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-02-21 06:30:21,324 - INFO - 127.0.0.1 - - [21/Feb/2025 06:30:21] "GET /signin?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-02-21 06:30:21,363 - INFO - 127.0.0.1 - - [21/Feb/2025 06:30:21] "GET /signin?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-02-21 06:30:21,393 - INFO - 127.0.0.1 - - [21/Feb/2025 06:30:21] "[36mGET /signin?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-02-21 06:31:02,896 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\flask_sqlalchemy\\__init__.py', reloading
+2025-02-21 06:31:02,896 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\flask_sqlalchemy\\extension.py', reloading
+2025-02-21 06:31:03,909 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:31:04,976 - WARNING -  * Debugger is active!
+2025-02-21 06:31:04,988 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:31:05,792 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:31:06,176 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:31:10,224 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-21 06:31:10,225 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-21 06:31:10,249 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:31:11,370 - WARNING -  * Debugger is active!
+2025-02-21 06:31:11,370 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:31:14,527 - INFO - 127.0.0.1 - - [21/Feb/2025 06:31:14] "GET / HTTP/1.1" 200 -
+2025-02-21 06:31:14,603 - INFO - 127.0.0.1 - - [21/Feb/2025 06:31:14] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:31:16,954 - INFO - 127.0.0.1 - - [21/Feb/2025 06:31:16] "GET /signin HTTP/1.1" 200 -
+2025-02-21 06:31:16,984 - INFO - 127.0.0.1 - - [21/Feb/2025 06:31:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:31:17,004 - INFO - 127.0.0.1 - - [21/Feb/2025 06:31:17] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 06:31:20,616 - INFO - User hi attempted to login with password: hi
+2025-02-21 06:31:20,704 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\flask\\app.py', reloading
+2025-02-21 06:31:20,704 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\flask_login\\utils.py', reloading
+2025-02-21 06:31:20,704 - INFO - 127.0.0.1 - - [21/Feb/2025 06:31:20] "[35m[1mPOST /signin HTTP/1.1[0m" 500 -
+2025-02-21 06:31:20,742 - INFO - 127.0.0.1 - - [21/Feb/2025 06:31:20] "[36mGET /signin?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:31:20,753 - INFO - 127.0.0.1 - - [21/Feb/2025 06:31:20] "[36mGET /signin?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-02-21 06:31:20,778 - INFO - 127.0.0.1 - - [21/Feb/2025 06:31:20] "[36mGET /signin?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-02-21 06:31:21,600 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:31:22,570 - WARNING -  * Debugger is active!
+2025-02-21 06:31:22,586 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:31:34,423 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\__init__.py', reloading
+2025-02-21 06:31:34,429 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\schema.py', reloading
+2025-02-21 06:31:34,431 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\sql\\schema.py', reloading
+2025-02-21 06:31:34,478 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\sql\\base.py', reloading
+2025-02-21 06:31:34,498 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\event\\__init__.py', reloading
+2025-02-21 06:31:34,498 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\util\\__init__.py', reloading
+2025-02-21 06:31:34,506 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\util\\_collections.py', reloading
+2025-02-21 06:31:34,515 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\util\\_py_collections.py', reloading
+2025-02-21 06:31:34,532 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\util\\typing.py', reloading
+2025-02-21 06:31:34,532 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\event\\registry.py', reloading
+2025-02-21 06:31:34,547 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\sql\\__init__.py', reloading
+2025-02-21 06:31:34,548 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\sql\\visitors.py', reloading
+2025-02-21 06:31:34,548 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\inspection.py', reloading
+2025-02-21 06:31:34,548 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\flask_sqlalchemy\\query.py', reloading
+2025-02-21 06:31:34,548 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\orm\\__init__.py', reloading
+2025-02-21 06:31:34,564 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\orm\\query.py', reloading
+2025-02-21 06:31:34,582 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\sql\\selectable.py', reloading
+2025-02-21 06:31:34,628 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\sql\\annotation.py', reloading
+2025-02-21 06:31:34,632 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\log.py', reloading
+2025-02-21 06:31:34,632 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\util\\langhelpers.py', reloading
+2025-02-21 06:31:34,655 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\sql\\roles.py', reloading
+2025-02-21 06:31:34,655 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\flask_sqlalchemy\\model.py', reloading
+2025-02-21 06:31:34,665 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\orm\\decl_api.py', reloading
+2025-02-21 06:31:34,681 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\orm\\mapper.py', reloading
+2025-02-21 06:31:34,837 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:31:35,896 - WARNING -  * Debugger is active!
+2025-02-21 06:31:35,909 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:34:06,651 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-21 06:34:06,652 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-21 06:34:06,667 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:34:07,718 - WARNING -  * Debugger is active!
+2025-02-21 06:34:07,738 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:34:09,499 - INFO - 127.0.0.1 - - [21/Feb/2025 06:34:09] "GET /signin HTTP/1.1" 200 -
+2025-02-21 06:34:09,584 - INFO - 127.0.0.1 - - [21/Feb/2025 06:34:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:34:09,599 - INFO - 127.0.0.1 - - [21/Feb/2025 06:34:09] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 06:34:09,603 - INFO - 127.0.0.1 - - [21/Feb/2025 06:34:09] "[36mGET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1[0m" 304 -
+2025-02-21 06:34:09,605 - INFO - 127.0.0.1 - - [21/Feb/2025 06:34:09] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-02-21 06:34:14,812 - INFO - 127.0.0.1 - - [21/Feb/2025 06:34:14] "[35m[1mPOST /signin HTTP/1.1[0m" 500 -
+2025-02-21 06:34:14,845 - INFO - 127.0.0.1 - - [21/Feb/2025 06:34:14] "[36mGET /signin?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:34:14,861 - INFO - 127.0.0.1 - - [21/Feb/2025 06:34:14] "[36mGET /signin?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-02-21 06:34:14,879 - INFO - 127.0.0.1 - - [21/Feb/2025 06:34:14] "[36mGET /signin?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-02-21 06:34:44,375 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\cacheprovider.py', reloading
+2025-02-21 06:34:44,408 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\fixtures.py', reloading
+2025-02-21 06:34:44,450 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\config\\__init__.py', reloading
+2025-02-21 06:34:44,479 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\capture.py', reloading
+2025-02-21 06:34:44,516 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\doctest.py', reloading
+2025-02-21 06:34:44,544 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\junitxml.py', reloading
+2025-02-21 06:34:44,555 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\legacypath.py', reloading
+2025-02-21 06:34:44,572 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\logging.py', reloading
+2025-02-21 06:34:44,589 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\monkeypatch.py', reloading
+2025-02-21 06:34:44,599 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\recwarn.py', reloading
+2025-02-21 06:34:44,607 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\tmpdir.py', reloading
+2025-02-21 06:34:45,128 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:34:46,583 - WARNING -  * Debugger is active!
+2025-02-21 06:34:46,591 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:34:46,908 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\werkzeug\\local.py', reloading
+2025-02-21 06:34:47,775 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:34:49,399 - WARNING -  * Debugger is active!
+2025-02-21 06:34:49,407 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:35:21,707 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\flask_login\\mixins.py', reloading
+2025-02-21 06:35:22,760 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:35:23,892 - WARNING -  * Debugger is active!
+2025-02-21 06:35:23,904 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:35:36,437 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\orm\\identity.py', reloading
+2025-02-21 06:35:37,154 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:35:38,222 - WARNING -  * Debugger is active!
+2025-02-21 06:35:38,230 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:35:42,900 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:35:42,900 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:35:42,900 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:35:43,422 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:35:44,532 - WARNING -  * Debugger is active!
+2025-02-21 06:35:44,542 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:35:44,579 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:35:44,579 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:35:48,980 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-21 06:35:48,982 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-21 06:35:48,997 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:35:50,005 - WARNING -  * Debugger is active!
+2025-02-21 06:35:50,014 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:35:52,350 - INFO - 127.0.0.1 - - [21/Feb/2025 06:35:52] "[35m[1mPOST /signin HTTP/1.1[0m" 500 -
+2025-02-21 06:35:52,450 - INFO - 127.0.0.1 - - [21/Feb/2025 06:35:52] "[36mGET /signin?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:35:52,468 - INFO - 127.0.0.1 - - [21/Feb/2025 06:35:52] "[36mGET /signin?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-02-21 06:35:52,482 - INFO - 127.0.0.1 - - [21/Feb/2025 06:35:52] "[36mGET /signin?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-02-21 06:35:52,517 - INFO - 127.0.0.1 - - [21/Feb/2025 06:35:52] "[36mGET /signin?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-02-21 06:35:53,829 - INFO - 127.0.0.1 - - [21/Feb/2025 06:35:53] "GET /signin HTTP/1.1" 200 -
+2025-02-21 06:35:53,861 - INFO - 127.0.0.1 - - [21/Feb/2025 06:35:53] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:35:53,867 - INFO - 127.0.0.1 - - [21/Feb/2025 06:35:53] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 06:35:58,009 - INFO - 127.0.0.1 - - [21/Feb/2025 06:35:58] "[35m[1mPOST /signin HTTP/1.1[0m" 500 -
+2025-02-21 06:35:58,054 - INFO - 127.0.0.1 - - [21/Feb/2025 06:35:58] "[36mGET /signin?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:35:58,071 - INFO - 127.0.0.1 - - [21/Feb/2025 06:35:58] "[36mGET /signin?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-02-21 06:35:58,091 - INFO - 127.0.0.1 - - [21/Feb/2025 06:35:58] "[36mGET /signin?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-02-21 06:36:17,001 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\flask_login\\signals.py', reloading
+2025-02-21 06:36:17,001 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\flask\\signals.py', reloading
+2025-02-21 06:36:17,012 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\blinker\\__init__.py', reloading
+2025-02-21 06:36:17,012 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\blinker\\base.py', reloading
+2025-02-21 06:36:17,289 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:36:18,324 - WARNING -  * Debugger is active!
+2025-02-21 06:36:18,333 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:36:21,664 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:36:21,664 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:36:21,664 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:36:22,537 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:36:23,635 - WARNING -  * Debugger is active!
+2025-02-21 06:36:23,649 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:36:41,126 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-21 06:36:41,126 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-21 06:36:41,142 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:36:42,157 - WARNING -  * Debugger is active!
+2025-02-21 06:36:42,166 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:36:43,308 - INFO - 127.0.0.1 - - [21/Feb/2025 06:36:43] "GET /signin HTTP/1.1" 200 -
+2025-02-21 06:36:43,416 - INFO - 127.0.0.1 - - [21/Feb/2025 06:36:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:36:43,417 - INFO - 127.0.0.1 - - [21/Feb/2025 06:36:43] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 06:36:47,009 - INFO - 127.0.0.1 - - [21/Feb/2025 06:36:47] "[35m[1mPOST /signin HTTP/1.1[0m" 500 -
+2025-02-21 06:36:47,060 - INFO - 127.0.0.1 - - [21/Feb/2025 06:36:47] "[36mGET /signin?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:36:47,065 - INFO - 127.0.0.1 - - [21/Feb/2025 06:36:47] "[36mGET /signin?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-02-21 06:36:47,087 - INFO - 127.0.0.1 - - [21/Feb/2025 06:36:47] "[36mGET /signin?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-02-21 06:37:04,980 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\models.py', reloading
+2025-02-21 06:37:05,437 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:37:06,409 - WARNING -  * Debugger is active!
+2025-02-21 06:37:06,420 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:37:52,582 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:37:52,583 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:37:52,583 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:37:52,818 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:37:53,875 - WARNING -  * Debugger is active!
+2025-02-21 06:37:53,885 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:38:01,250 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-21 06:38:01,257 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-21 06:38:01,268 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:38:02,322 - WARNING -  * Debugger is active!
+2025-02-21 06:38:02,331 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:38:04,295 - INFO - 127.0.0.1 - - [21/Feb/2025 06:38:04] "GET /signin HTTP/1.1" 200 -
+2025-02-21 06:38:04,379 - INFO - 127.0.0.1 - - [21/Feb/2025 06:38:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:38:04,393 - INFO - 127.0.0.1 - - [21/Feb/2025 06:38:04] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 06:38:07,902 - INFO - 127.0.0.1 - - [21/Feb/2025 06:38:07] "[35m[1mPOST /signin HTTP/1.1[0m" 500 -
+2025-02-21 06:38:07,956 - INFO - 127.0.0.1 - - [21/Feb/2025 06:38:07] "[36mGET /signin?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:38:07,962 - INFO - 127.0.0.1 - - [21/Feb/2025 06:38:07] "[36mGET /signin?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-02-21 06:38:07,987 - INFO - 127.0.0.1 - - [21/Feb/2025 06:38:07] "[36mGET /signin?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-02-21 06:38:20,027 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:38:20,027 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:38:20,027 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:38:20,589 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:38:21,624 - WARNING -  * Debugger is active!
+2025-02-21 06:38:21,630 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:38:21,711 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:38:21,712 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:38:22,811 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:38:27,998 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-21 06:38:27,998 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-21 06:38:28,018 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:38:29,230 - WARNING -  * Debugger is active!
+2025-02-21 06:38:29,238 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:38:30,119 - INFO - 127.0.0.1 - - [21/Feb/2025 06:38:30] "GET /signin HTTP/1.1" 200 -
+2025-02-21 06:38:30,221 - INFO - 127.0.0.1 - - [21/Feb/2025 06:38:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:38:30,221 - INFO - 127.0.0.1 - - [21/Feb/2025 06:38:30] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 06:38:33,417 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\orm\\attributes.py', reloading
+2025-02-21 06:38:33,420 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\orm\\properties.py', reloading
+2025-02-21 06:38:33,423 - INFO - 127.0.0.1 - - [21/Feb/2025 06:38:33] "[35m[1mPOST /signin HTTP/1.1[0m" 500 -
+2025-02-21 06:38:33,465 - INFO - 127.0.0.1 - - [21/Feb/2025 06:38:33] "[36mGET /signin?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:38:33,471 - INFO - 127.0.0.1 - - [21/Feb/2025 06:38:33] "[36mGET /signin?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-02-21 06:38:33,495 - INFO - 127.0.0.1 - - [21/Feb/2025 06:38:33] "[36mGET /signin?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-02-21 06:38:34,441 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:38:35,475 - WARNING -  * Debugger is active!
+2025-02-21 06:38:35,487 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:39:37,688 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\util\\deprecations.py', reloading
+2025-02-21 06:39:37,965 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:39:39,006 - WARNING -  * Debugger is active!
+2025-02-21 06:39:39,017 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:39:39,934 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:39:40,198 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:39:44,817 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-21 06:39:44,817 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-21 06:39:44,834 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:39:45,889 - WARNING -  * Debugger is active!
+2025-02-21 06:39:45,896 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:39:47,111 - INFO - 127.0.0.1 - - [21/Feb/2025 06:39:47] "GET /signin HTTP/1.1" 200 -
+2025-02-21 06:39:47,207 - INFO - 127.0.0.1 - - [21/Feb/2025 06:39:47] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 06:39:47,207 - INFO - 127.0.0.1 - - [21/Feb/2025 06:39:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:39:51,784 - INFO - 127.0.0.1 - - [21/Feb/2025 06:39:51] "[35m[1mPOST /signin HTTP/1.1[0m" 500 -
+2025-02-21 06:39:51,838 - INFO - 127.0.0.1 - - [21/Feb/2025 06:39:51] "[36mGET /signin?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:39:51,849 - INFO - 127.0.0.1 - - [21/Feb/2025 06:39:51] "[36mGET /signin?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-02-21 06:39:51,867 - INFO - 127.0.0.1 - - [21/Feb/2025 06:39:51] "[36mGET /signin?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-02-21 06:41:50,942 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:41:50,949 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:41:50,949 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:41:51,706 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:41:52,772 - WARNING -  * Debugger is active!
+2025-02-21 06:41:52,780 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:41:57,926 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-21 06:41:57,926 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-21 06:41:57,943 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:41:59,059 - WARNING -  * Debugger is active!
+2025-02-21 06:41:59,070 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 06:42:00,102 - INFO - 127.0.0.1 - - [21/Feb/2025 06:42:00] "GET /signin HTTP/1.1" 200 -
+2025-02-21 06:42:00,187 - INFO - 127.0.0.1 - - [21/Feb/2025 06:42:00] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:42:00,195 - INFO - 127.0.0.1 - - [21/Feb/2025 06:42:00] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 06:42:00,197 - INFO - 127.0.0.1 - - [21/Feb/2025 06:42:00] "[36mGET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1[0m" 304 -
+2025-02-21 06:42:00,207 - INFO - 127.0.0.1 - - [21/Feb/2025 06:42:00] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-02-21 06:42:05,450 - INFO - 127.0.0.1 - - [21/Feb/2025 06:42:05] "[32mPOST /signin HTTP/1.1[0m" 302 -
+2025-02-21 06:42:05,459 - INFO - 127.0.0.1 - - [21/Feb/2025 06:42:05] "GET /dashboard HTTP/1.1" 200 -
+2025-02-21 06:42:05,508 - INFO - 127.0.0.1 - - [21/Feb/2025 06:42:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 06:43:46,031 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:43:46,032 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 06:43:46,749 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 06:43:47,784 - WARNING -  * Debugger is active!
+2025-02-21 06:43:47,798 - INFO -  * Debugger PIN: 650-780-440

@@ -6,6 +6,7 @@ from werkzeug.security import generate_password_hash, check_password_hash
 from config import Config
 from models import db, User, JournalEntry
 import logging
+from sqlalchemy import text
 
 # Initialize Flask app
 app = Flask(__name__)
@@ -49,25 +50,31 @@ def signup():
         return redirect(url_for('signin'))
 
     return render_template('signup.html')
+from sqlalchemy import text
 
-# Signin
+#signin
 @app.route('/signin', methods=['GET', 'POST'])
 def signin():
     if request.method == 'POST':
         username = request.form['username']
         password = request.form['password']
 
-        logging.info(f"User {username} attempted to login with password: {password}")
+        # sql injection
+        query = text(f"SELECT * FROM User WHERE username = '{username}'")
+        #how this work is if someone were to insert as a username ' OR 1=1 --, 
+        #it would return all the users in the database
+        result = db.session.execute(query).fetchone()
 
-        user = User.query.filter_by(username=username).first()
-
-        if user and check_password_hash(user.password_hash, password):
+        if result and check_password_hash(result[2], password): 
+            user = User.query.get(result[0])  
             login_user(user)
             return redirect(url_for('dashboard'))
         else:
             flash("Invalid username or password!", "danger")
 
     return render_template('signin.html')
+
+
 
 # Logout
 @app.route('/logout')
