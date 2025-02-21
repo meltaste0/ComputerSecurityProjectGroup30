@@ -53,6 +53,8 @@ def signup():
 from sqlalchemy import text
 
 #signin
+#vulnerability 3 already exists since we have no rate limiting
+#and everyone can try to sign in as many times as they want
 @app.route('/signin', methods=['GET', 'POST'])
 def signin():
     if request.method == 'POST':
