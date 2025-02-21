@@ -125,7 +125,7 @@ def dashboard():
         decoded_entries.append({
             "id": entry.id,
             "title": entry.title,
-            "content": decoded_content,
+            "content": decoded_content,  # decoded content
             "timestamp": entry.timestamp
         })
 
