@@ -7,11 +7,11 @@ from config import Config
 from models import db, User, JournalEntry
 import logging
 
-#Initialize Flask app
+# Initialize Flask app
 app = Flask(__name__)
 app.config.from_object(Config)
 
-#Initialize database & login manager
+# Initialize database & login manager
 db.init_app(app)
 migrate = Migrate(app, db)
 login_manager = LoginManager()
@@ -23,7 +23,7 @@ logging.basicConfig(filename='app.log', level=logging.INFO,
 
 @login_manager.user_loader
 def load_user(user_id):
-    return User.query.get(int(user_id))
+    return db.session.get(User, int(user_id))
 
 # Home Page
 @app.route('/')
@@ -50,7 +50,7 @@ def signup():
 
     return render_template('signup.html')
 
-# 🔑 Signin
+# Signin
 @app.route('/signin', methods=['GET', 'POST'])
 def signin():
     if request.method == 'POST':
@@ -83,7 +83,7 @@ def dashboard():
     entries = JournalEntry.query.filter_by(user_id=current_user.id).all()
     return render_template('dashboard.html', entries=entries)
 
-#Add Journal Entry
+# Add Journal Entry
 @app.route('/add_entry', methods=['GET', 'POST'])
 @login_required
 def add_entry():

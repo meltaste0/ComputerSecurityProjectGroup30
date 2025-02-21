@@ -43,3 +43,87 @@
 2025-02-21 00:52:32,788 - INFO - 127.0.0.1 - - [21/Feb/2025 00:52:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
 2025-02-21 00:52:37,190 - INFO - 127.0.0.1 - - [21/Feb/2025 00:52:37] "GET /admin HTTP/1.1" 200 -
 2025-02-21 00:52:41,456 - INFO -  * Detected change in 'c:\\Users\\Lokale gebruiker\\Downloads\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 05:32:49,529 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-21 05:32:49,533 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-21 05:32:49,581 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 05:32:51,214 - WARNING -  * Debugger is active!
+2025-02-21 05:32:51,233 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 05:33:19,803 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-21 05:33:19,803 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-21 05:33:19,829 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 05:33:21,347 - WARNING -  * Debugger is active!
+2025-02-21 05:33:21,347 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 05:35:51,992 - INFO - 127.0.0.1 - - [21/Feb/2025 05:35:51] "GET / HTTP/1.1" 200 -
+2025-02-21 05:35:52,181 - INFO - 127.0.0.1 - - [21/Feb/2025 05:35:52] "GET /static/style.css HTTP/1.1" 200 -
+2025-02-21 05:35:52,218 - INFO - 127.0.0.1 - - [21/Feb/2025 05:35:52] "GET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1" 200 -
+2025-02-21 05:35:52,236 - INFO - 127.0.0.1 - - [21/Feb/2025 05:35:52] "GET /static/font/SquareAntiqua-Book.ttf HTTP/1.1" 200 -
+2025-02-21 05:35:52,272 - INFO - 127.0.0.1 - - [21/Feb/2025 05:35:52] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-02-21 05:36:06,461 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:06] "GET /signin HTTP/1.1" 200 -
+2025-02-21 05:36:06,512 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 05:36:06,546 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:06] "GET /static/script.js HTTP/1.1" 200 -
+2025-02-21 05:36:10,564 - INFO - User hi attempted to login with password: hi
+2025-02-21 05:36:10,596 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:10] "POST /signin HTTP/1.1" 200 -
+2025-02-21 05:36:10,658 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 05:36:10,662 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:10] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 05:36:12,674 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:12] "GET / HTTP/1.1" 200 -
+2025-02-21 05:36:12,765 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 05:36:13,469 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:13] "GET /signup HTTP/1.1" 200 -
+2025-02-21 05:36:13,529 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 05:36:13,560 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:13] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 05:36:16,992 - INFO - New user signup with Username: hi, Password: hi
+2025-02-21 05:36:17,172 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:17] "[32mPOST /signup HTTP/1.1[0m" 302 -
+2025-02-21 05:36:17,182 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:17] "GET /signin HTTP/1.1" 200 -
+2025-02-21 05:36:17,243 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 05:36:17,266 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:17] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 05:36:21,374 - INFO - User hi attempted to login with password: hi
+2025-02-21 05:36:21,519 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:21] "[32mPOST /signin HTTP/1.1[0m" 302 -
+2025-02-21 05:36:21,556 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:21] "GET /dashboard HTTP/1.1" 200 -
+2025-02-21 05:36:21,617 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 05:36:23,841 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:23] "GET /add_entry HTTP/1.1" 200 -
+2025-02-21 05:36:23,899 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 05:36:28,135 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:28] "[32mPOST /add_entry HTTP/1.1[0m" 302 -
+2025-02-21 05:36:28,148 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:28] "GET /dashboard HTTP/1.1" 200 -
+2025-02-21 05:36:28,210 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 05:36:30,327 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:30] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-02-21 05:36:30,333 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:30] "GET / HTTP/1.1" 200 -
+2025-02-21 05:36:30,375 - INFO - 127.0.0.1 - - [21/Feb/2025 05:36:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 05:40:16,324 - INFO - 127.0.0.1 - - [21/Feb/2025 05:40:16] "[32mGET /admin HTTP/1.1[0m" 302 -
+2025-02-21 05:40:16,354 - INFO - 127.0.0.1 - - [21/Feb/2025 05:40:16] "GET /signin?next=/admin HTTP/1.1" 200 -
+2025-02-21 05:40:16,413 - INFO - 127.0.0.1 - - [21/Feb/2025 05:40:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 05:40:16,440 - INFO - 127.0.0.1 - - [21/Feb/2025 05:40:16] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 05:40:23,028 - INFO - User hi attempted to login with password: hi
+2025-02-21 05:40:23,181 - INFO - 127.0.0.1 - - [21/Feb/2025 05:40:23] "[32mPOST /signin HTTP/1.1[0m" 302 -
+2025-02-21 05:40:23,195 - INFO - 127.0.0.1 - - [21/Feb/2025 05:40:23] "GET /dashboard HTTP/1.1" 200 -
+2025-02-21 05:40:23,250 - INFO - 127.0.0.1 - - [21/Feb/2025 05:40:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 05:42:50,944 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\engine\\interfaces.py', reloading
+2025-02-21 05:42:51,034 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\sql\\compiler.py', reloading
+2025-02-21 05:42:51,240 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\sql\\_orm_types.py', reloading
+2025-02-21 05:42:51,591 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 05:42:51,593 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-02-21 05:42:52,175 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 05:42:54,168 - WARNING -  * Debugger is active!
+2025-02-21 05:42:54,185 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 05:43:02,130 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-21 05:43:02,130 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-21 05:43:02,163 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 05:43:03,778 - WARNING -  * Debugger is active!
+2025-02-21 05:43:03,796 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 05:43:15,713 - INFO - 127.0.0.1 - - [21/Feb/2025 05:43:15] "GET /admin HTTP/1.1" 200 -
+2025-02-21 05:43:29,895 - INFO - 127.0.0.1 - - [21/Feb/2025 05:43:29] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-02-21 05:43:29,911 - INFO - 127.0.0.1 - - [21/Feb/2025 05:43:29] "GET / HTTP/1.1" 200 -
+2025-02-21 05:43:30,091 - INFO - 127.0.0.1 - - [21/Feb/2025 05:43:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 05:46:35,472 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-21 05:46:35,472 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-21 05:46:35,496 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 05:46:37,099 - WARNING -  * Debugger is active!
+2025-02-21 05:46:37,118 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 05:55:41,373 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-21 05:55:41,373 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-21 05:55:41,410 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 05:55:42,990 - WARNING -  * Debugger is active!
+2025-02-21 05:55:43,006 - INFO -  * Debugger PIN: 650-780-440
