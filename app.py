@@ -67,14 +67,12 @@ def signin():
         #it would return all the users in the database
         result = db.session.execute(query).fetchone()
 
-        if result:
-            result_dict = dict(result)
-            if check_password_hash(result_dict['password_hash'], password):
-                user = db.session.get(User, result_dict['id'])
-                login_user(user)
-                return redirect(url_for('dashboard'))
-            else:
-                flash("Invalid username or password!", "danger")
+        if result and check_password_hash(result[2], password): 
+            user = User.query.get(result[0])  
+            login_user(user)
+            return redirect(url_for('dashboard'))
+        else:
+            flash("Invalid username or password!", "danger")
 
     return render_template('signin.html')
 
@@ -134,7 +132,7 @@ def delete_entry(id):
 @app.route('/admin')
 @login_required
 def admin_dashboard():
-    users = User.query.all()
+    users = db.session.query(User).all()
     return render_template('admin.html', users=users)
 
 if __name__ == '__main__':
