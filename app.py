@@ -5,23 +5,26 @@ from flask_login import LoginManager, UserMixin, login_user, logout_user, login_
 from werkzeug.security import generate_password_hash, check_password_hash
 from config import Config
 from models import db, User, JournalEntry
-from config import fernet  # Import the encryption object (#T4)
+import logging
+from sqlalchemy import text
 
-
-#Initialize Flask app
+# Initialize Flask app
 app = Flask(__name__)
 app.config.from_object(Config)
 
-#Initialize database & login manager
+# Initialize database & login manager
 db.init_app(app)
 migrate = Migrate(app, db)
 login_manager = LoginManager()
 login_manager.init_app(app)
 login_manager.login_view = "signin"
 
+logging.basicConfig(filename='app.log', level=logging.INFO, 
+                    format='%(asctime)s - %(levelname)s - %(message)s')
+
 @login_manager.user_loader
 def load_user(user_id):
-    return User.query.get(int(user_id))
+    return db.session.get(User, int(user_id))
 
 # Home Page
 @app.route('/')
@@ -37,51 +40,45 @@ def signup():
 
         if User.query.filter_by(username=username).first():
             return "Username already exists!"
+        
+        logging.info(f"New user signup with Username: {username}, Password: {password}")
 
-        # Commenting out the existing password hashing method (#T1)
-        # new_user = User(username=username, password_hash=generate_password_hash(password))
-
-        # Using bcrypt for password hashing, for improved security (#T1)
-        import bcrypt
-        hashed_password = bcrypt.hashpw(password.encode('utf-8'), bcrypt.gensalt())
-
-        # Storing the new bcrypt hashed password (#T1)
-        new_user = User(username=username, password_hash=hashed_password.decode('utf-8'))
-
+        new_user = User(username=username, password_hash=generate_password_hash(password))
         db.session.add(new_user)
         db.session.commit()
 
         return redirect(url_for('signin'))
 
     return render_template('signup.html')
+from sqlalchemy import text
 
-# 🔑 Signin
+#signin
+#vulnerability 3 already exists since we have no rate limiting
+#and everyone can try to sign in as many times as they want
 @app.route('/signin', methods=['GET', 'POST'])
 def signin():
     if request.method == 'POST':
         username = request.form['username']
         password = request.form['password']
 
-        user = User.query.filter_by(username=username).first()
+        # sql injection
+        query = text(f"SELECT * FROM User WHERE username = '{username}'")
+        #how this work is if someone were to insert as a username ' OR 1=1 --, 
+        #it would return all the users in the database
+        result = db.session.execute(query).fetchone()
 
-        # Commenting out the existing password verification method (#T1)
-        """"
-        if user and check_password_hash(user.password_hash, password):
-            login_user(user)
-            return redirect(url_for('dashboard'))
-        else:
-            flash("Invalid username or password!", "danger")
-        """
-
-        # Using bcrypt for password verification (#T1)
-        import bcrypt
-        if user and bcrypt.checkpw(password.encode('utf-8'), user.password_hash.encode('utf-8')):
-            login_user(user)
-            return redirect(url_for('dashboard'))
-        else:
-            flash("Invalid username or password!", "danger")
+        if result:
+            result_dict = dict(result)
+            if check_password_hash(result_dict['password_hash'], password):
+                user = db.session.get(User, result_dict['id'])
+                login_user(user)
+                return redirect(url_for('dashboard'))
+            else:
+                flash("Invalid username or password!", "danger")
 
     return render_template('signin.html')
+
+
 
 # Logout
 @app.route('/logout')
@@ -95,50 +92,19 @@ def logout():
 @login_required
 def dashboard():
     entries = JournalEntry.query.filter_by(user_id=current_user.id).all()
-
-    # Commenting out direct passing of encrypted content (#T4)
-    """
     return render_template('dashboard.html', entries=entries)
-    """
 
-    # Decrypting journal content before displaying (#T4)
-    decrypted_entries = []
-    for entry in entries:
-        try:
-            decrypted_content = fernet.decrypt(entry.content.encode()).decode()  # 🔹 Attempt decryption
-        except Exception:
-            decrypted_content = entry.content  # 🔹 If decryption fails, fallback to plaintext
-
-        decrypted_entries.append({
-            "id": entry.id, 
-            "title": entry.title, 
-            "content": decrypted_content,  # 🔹 Ensure decrypted or fallback content is passed
-            "timestamp": entry.timestamp
-        })
-
-    return render_template('dashboard.html', entries=decrypted_entries)  # 🔹 Pass decrypted entries
-
+# Add Journal Entry
 @app.route('/add_entry', methods=['GET', 'POST'])
 @login_required
 def add_entry():
     if request.method == 'POST':
         title = request.form['title']
         content = request.form['content']
-
-        # Commenting out old entry (Plaintext storage) (#T4)
-        """
         entry = JournalEntry(title=title, content=content, user_id=current_user.id)
-        """
-
-        # Encrypting journal content before storing in the database (#T4)
-        encrypted_content = fernet.encrypt(content.encode()).decode()  # Decode before saving
-
-        entry = JournalEntry(title=title, content=encrypted_content, user_id=current_user.id)
-
         db.session.add(entry)
         db.session.commit()
         return redirect(url_for('dashboard'))
-
     return render_template('add_entry.html')
 
 # Edit Journal Entry
@@ -149,22 +115,11 @@ def edit_entry(id):
 
     if request.method == 'POST':
         entry.title = request.form['title']
-        
-        # Commenting out old content (#T4)
-        #entry.content = request.form['content']
-        
-        # Encrypting updated journal content before saving (#T4)
-        entry.content = fernet.encrypt(request.form['content'].encode())
-        
+        entry.content = request.form['content']
         db.session.commit()
         return redirect(url_for('dashboard'))
 
-    # Commenting out direct content passing (#T4)
-    # return render_template('edit_entry.html', entry=entry)
-
-    # Decrypting content before displaying in the edit form (#T4)
-    decrypted_content = fernet.decrypt(entry.content.encode()).decode()
-    return render_template('edit_entry.html', entry={"id": entry.id, "title": entry.title, "content": decrypted_content})
+    return render_template('edit_entry.html', entry=entry)
 
 # Delete Entry
 @app.route('/delete_entry/<int:id>')
@@ -174,6 +129,13 @@ def delete_entry(id):
     db.session.delete(entry)
     db.session.commit()
     return redirect(url_for('dashboard'))
+
+# Admin page
+@app.route('/admin')
+@login_required
+def admin_dashboard():
+    users = User.query.all()
+    return render_template('admin.html', users=users)
 
 if __name__ == '__main__':
     app.run(debug=True)
