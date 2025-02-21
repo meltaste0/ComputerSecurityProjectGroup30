@@ -67,12 +67,15 @@ def signin():
         #it would return all the users in the database
         result = db.session.execute(query).fetchone()
 
-        if result and check_password_hash(result[2], password): 
-            user = User.query.get(result[0])  
-            login_user(user)
-            return redirect(url_for('dashboard'))
+        if result:
+            if check_password_hash(result[2], password):
+                user = User.query.get(result[0])
+                login_user(user)
+                return redirect(url_for('dashboard'))
+            else:
+                flash("Password is incorrect for this username!", "danger")  # Exposes that the username is valid!
         else:
-            flash("Invalid username or password!", "danger")
+            flash("Username does not exist!", "danger")  # Exposes that the username is invalid!
 
     return render_template('signin.html')
 

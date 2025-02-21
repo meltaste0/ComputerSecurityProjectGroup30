@@ -13,3 +13,65 @@
 2025-02-21 09:51:06,952 - INFO - 127.0.0.1 - - [21/Feb/2025 09:51:06] "GET /dashboard HTTP/1.1" 200 -
 2025-02-21 09:51:07,036 - INFO - 127.0.0.1 - - [21/Feb/2025 09:51:07] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
 2025-02-21 09:51:12,755 - INFO - 127.0.0.1 - - [21/Feb/2025 09:51:12] "GET /admin HTTP/1.1" 200 -
+2025-02-21 10:06:20,706 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-21 10:06:20,706 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-21 10:06:20,733 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 10:06:22,407 - WARNING -  * Debugger is active!
+2025-02-21 10:06:22,422 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 10:06:28,064 - INFO - 127.0.0.1 - - [21/Feb/2025 10:06:28] "GET / HTTP/1.1" 200 -
+2025-02-21 10:06:28,222 - INFO - 127.0.0.1 - - [21/Feb/2025 10:06:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 10:06:28,244 - INFO - 127.0.0.1 - - [21/Feb/2025 10:06:28] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-02-21 10:06:28,250 - INFO - 127.0.0.1 - - [21/Feb/2025 10:06:28] "[36mGET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1[0m" 304 -
+2025-02-21 10:06:29,754 - INFO - 127.0.0.1 - - [21/Feb/2025 10:06:29] "GET /signin HTTP/1.1" 200 -
+2025-02-21 10:06:29,825 - INFO - 127.0.0.1 - - [21/Feb/2025 10:06:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 10:06:29,843 - INFO - 127.0.0.1 - - [21/Feb/2025 10:06:29] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 10:06:32,706 - INFO - 127.0.0.1 - - [21/Feb/2025 10:06:32] "POST /signin HTTP/1.1" 200 -
+2025-02-21 10:06:32,773 - INFO - 127.0.0.1 - - [21/Feb/2025 10:06:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 10:06:32,803 - INFO - 127.0.0.1 - - [21/Feb/2025 10:06:32] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 10:06:57,560 - INFO - 127.0.0.1 - - [21/Feb/2025 10:06:57] "GET / HTTP/1.1" 200 -
+2025-02-21 10:06:57,635 - INFO - 127.0.0.1 - - [21/Feb/2025 10:06:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 10:06:58,962 - INFO - 127.0.0.1 - - [21/Feb/2025 10:06:58] "GET /signup HTTP/1.1" 200 -
+2025-02-21 10:06:59,055 - INFO - 127.0.0.1 - - [21/Feb/2025 10:06:59] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 10:06:59,085 - INFO - 127.0.0.1 - - [21/Feb/2025 10:06:59] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 10:07:00,454 - INFO - 127.0.0.1 - - [21/Feb/2025 10:07:00] "GET / HTTP/1.1" 200 -
+2025-02-21 10:07:00,533 - INFO - 127.0.0.1 - - [21/Feb/2025 10:07:00] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 10:07:01,209 - INFO - 127.0.0.1 - - [21/Feb/2025 10:07:01] "GET /signin HTTP/1.1" 200 -
+2025-02-21 10:07:01,301 - INFO - 127.0.0.1 - - [21/Feb/2025 10:07:01] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 10:07:01,311 - INFO - 127.0.0.1 - - [21/Feb/2025 10:07:01] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 10:07:04,168 - INFO - 127.0.0.1 - - [21/Feb/2025 10:07:04] "POST /signin HTTP/1.1" 200 -
+2025-02-21 10:07:04,247 - INFO - 127.0.0.1 - - [21/Feb/2025 10:07:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 10:07:04,255 - INFO - 127.0.0.1 - - [21/Feb/2025 10:07:04] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 10:07:06,065 - INFO - 127.0.0.1 - - [21/Feb/2025 10:07:06] "GET / HTTP/1.1" 200 -
+2025-02-21 10:07:06,183 - INFO - 127.0.0.1 - - [21/Feb/2025 10:07:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 10:09:58,199 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-21 10:09:58,199 - INFO - [33mPress CTRL+C to quit[0m
+2025-02-21 10:09:58,231 - INFO -  * Restarting with watchdog (windowsapi)
+2025-02-21 10:09:59,910 - WARNING -  * Debugger is active!
+2025-02-21 10:09:59,919 - INFO -  * Debugger PIN: 650-780-440
+2025-02-21 10:10:03,411 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:03] "GET / HTTP/1.1" 200 -
+2025-02-21 10:10:03,581 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 10:10:03,601 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:03] "[36mGET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1[0m" 304 -
+2025-02-21 10:10:03,603 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:03] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-02-21 10:10:06,475 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:06] "GET /signin HTTP/1.1" 200 -
+2025-02-21 10:10:06,592 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 10:10:06,608 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:06] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 10:10:12,695 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:12] "[32mPOST /signin HTTP/1.1[0m" 302 -
+2025-02-21 10:10:12,713 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:12] "GET /dashboard HTTP/1.1" 200 -
+2025-02-21 10:10:12,799 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 10:10:14,060 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:14] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-02-21 10:10:14,095 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:14] "GET / HTTP/1.1" 200 -
+2025-02-21 10:10:14,165 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:14] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 10:10:16,814 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:16] "GET /signin HTTP/1.1" 200 -
+2025-02-21 10:10:16,913 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 10:10:16,923 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:16] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 10:10:20,279 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:20] "POST /signin HTTP/1.1" 200 -
+2025-02-21 10:10:20,334 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 10:10:20,355 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:20] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 10:10:27,737 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:27] "POST /signin HTTP/1.1" 200 -
+2025-02-21 10:10:27,845 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 10:10:27,857 - INFO - 127.0.0.1 - - [21/Feb/2025 10:10:27] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-02-21 10:11:20,270 - INFO - 127.0.0.1 - - [21/Feb/2025 10:11:20] "POST /signin HTTP/1.1" 200 -
+2025-02-21 10:11:20,342 - INFO - 127.0.0.1 - - [21/Feb/2025 10:11:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-02-21 10:11:20,360 - INFO - 127.0.0.1 - - [21/Feb/2025 10:11:20] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
