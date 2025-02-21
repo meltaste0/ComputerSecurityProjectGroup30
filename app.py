@@ -6,6 +6,7 @@ from werkzeug.security import generate_password_hash, check_password_hash
 from config import Config
 from models import db, User, JournalEntry
 import logging
+import base64
 
 #Initialize Flask app
 app = Flask(__name__)
@@ -42,7 +43,16 @@ def signup():
         
         logging.info(f"New user signup with Username: {username}, Password: {password}")
 
-        new_user = User(username=username, password_hash=generate_password_hash(password))
+        # Commenting out secure hashing
+        
+        # new_user = User(username=username, password_hash=generate_password_hash(password))
+        
+        # Using Base64 encoding (insecure, easily reversible)
+        encoded_password = base64.b64encode(password.encode()).decode()
+
+        # Storing weakly encoded password
+        new_user = User(username=username, password_hash=encoded_password)
+
         db.session.add(new_user)
         db.session.commit()
 
@@ -61,7 +71,17 @@ def signin():
 
         user = User.query.filter_by(username=username).first()
 
+        # Commenting out the secure password verification
+        """
         if user and check_password_hash(user.password_hash, password):
+            login_user(user)
+            return redirect(url_for('dashboard'))
+        else:
+            flash("Invalid username or password!", "danger")
+        """
+
+        # Using Base64 decoding to compare passwords (easily breakable)
+        if user and base64.b64decode(user.password_hash.encode()).decode() == password:
             login_user(user)
             return redirect(url_for('dashboard'))
         else:
@@ -76,25 +96,61 @@ def logout():
     logout_user()
     return redirect(url_for('home'))
 
+"""
 # Dashboard (Journal Entries)
 @app.route('/dashboard')
 @login_required
 def dashboard():
     entries = JournalEntry.query.filter_by(user_id=current_user.id).all()
     return render_template('dashboard.html', entries=entries)
+"""
 
-#Add Journal Entry
+# Dashboard (Journal Entries)
+@app.route('/dashboard')
+@login_required
+def dashboard():
+    entries = JournalEntry.query.filter_by(user_id=current_user.id).all()
+
+    # Comment out direct passing of database content
+    # return render_template('dashboard.html', entries=entries)
+
+    # Hex decode before displaying
+    decoded_entries = []
+    for entry in entries:
+        try:
+            decoded_content = bytes.fromhex(entry.content).decode()
+        except Exception:
+            decoded_content = entry.content  # if decoding fails
+
+        decoded_entries.append({
+            "id": entry.id,
+            "title": entry.title,
+            "content": decoded_content,
+            "timestamp": entry.timestamp
+        })
+
+    return render_template('dashboard.html', entries=decoded_entries)
+
+# Add Journal Entry
 @app.route('/add_entry', methods=['GET', 'POST'])
 @login_required
 def add_entry():
     if request.method == 'POST':
         title = request.form['title']
         content = request.form['content']
-        entry = JournalEntry(title=title, content=content, user_id=current_user.id)
+
+        # Comment out direct storage of plaintext content
+        # entry = JournalEntry(title=title, content=content, user_id=current_user.id)
+
+        # Hex encode content before storing
+        encoded_content = content.encode().hex()
+        entry = JournalEntry(title=title, content=encoded_content, user_id=current_user.id)
+
         db.session.add(entry)
         db.session.commit()
         return redirect(url_for('dashboard'))
     return render_template('add_entry.html')
+
 
 # Edit Journal Entry
 @app.route('/edit_entry/<int:id>', methods=['GET', 'POST'])
@@ -104,11 +160,22 @@ def edit_entry(id):
 
     if request.method == 'POST':
         entry.title = request.form['title']
-        entry.content = request.form['content']
+
+        # Comment out direct storage of plaintext content
+        # entry.content = request.form['content']
+
+        # Hex encode the updated content
+        entry.content = request.form['content'].encode().hex()
+
         db.session.commit()
         return redirect(url_for('dashboard'))
 
-    return render_template('edit_entry.html', entry=entry)
+    # return render_template('edit_entry.html', entry=entry)
+    
+    # Hex decode before display
+    decoded_content = bytes.fromhex(entry.content).decode()
+    return render_template('edit_entry.html', entry={"id": entry.id, "title": entry.title, "content": decoded_content})
+
 
 # Delete Entry
 @app.route('/delete_entry/<int:id>')
