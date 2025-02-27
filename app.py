@@ -138,5 +138,6 @@ def admin_dashboard():
     users = db.session.query(User).all()
     return render_template('admin.html', users=users)
 
-if __name__ == '__main__':
-    app.run(debug=True)
+if __name__ != "__main__":
+    gunicorn_app = app  # Needed for Gunicorn
+
