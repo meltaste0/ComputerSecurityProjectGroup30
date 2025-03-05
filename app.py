@@ -55,7 +55,7 @@ def signup():
 
     return render_template('signup.html')
 
-# 🔑 Signin
+# Signin
 @app.route('/signin', methods=['GET', 'POST'])
 def signin():
     if request.method == 'POST':
@@ -105,18 +105,18 @@ def dashboard():
     decrypted_entries = []
     for entry in entries:
         try:
-            decrypted_content = fernet.decrypt(entry.content.encode()).decode()  # 🔹 Attempt decryption
+            decrypted_content = fernet.decrypt(entry.content.encode()).decode()  # Attempt decryption
         except Exception:
-            decrypted_content = entry.content  # 🔹 If decryption fails, fallback to plaintext
+            decrypted_content = entry.content  # If decryption fails, fallback to plaintext
 
         decrypted_entries.append({
             "id": entry.id, 
             "title": entry.title, 
-            "content": decrypted_content,  # 🔹 Ensure decrypted or fallback content is passed
+            "content": decrypted_content,  # Ensure decrypted or fallback content is passed
             "timestamp": entry.timestamp
         })
 
-    return render_template('dashboard.html', entries=decrypted_entries)  # 🔹 Pass decrypted entries
+    return render_template('dashboard.html', entries=decrypted_entries)  # Pass decrypted entries
 
 @app.route('/add_entry', methods=['GET', 'POST'])
 @login_required
