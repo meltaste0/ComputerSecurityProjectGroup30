@@ -77,3 +77,27 @@
 2025-02-21 10:11:20,360 - INFO - 127.0.0.1 - - [21/Feb/2025 10:11:20] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
 2025-02-21 10:11:24,198 - INFO - 127.0.0.1 - - [21/Feb/2025 10:11:24] "GET / HTTP/1.1" 200 -
 2025-02-21 10:11:24,307 - INFO - 127.0.0.1 - - [21/Feb/2025 10:11:24] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 10:39:22,301 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-05 10:39:22,302 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-05 10:39:22,323 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-05 10:39:26,956 - WARNING -  * Debugger is active!
+2025-03-05 10:39:26,970 - INFO -  * Debugger PIN: 118-884-953
+2025-03-05 10:39:27,591 - INFO - 127.0.0.1 - - [05/Mar/2025 10:39:27] "GET / HTTP/1.1" 200 -
+2025-03-05 10:39:27,711 - INFO - 127.0.0.1 - - [05/Mar/2025 10:39:27] "GET /static/style.css HTTP/1.1" 200 -
+2025-03-05 10:39:27,760 - INFO - 127.0.0.1 - - [05/Mar/2025 10:39:27] "GET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1" 200 -
+2025-03-05 10:39:27,776 - INFO - 127.0.0.1 - - [05/Mar/2025 10:39:27] "GET /static/font/SquareAntiqua-Book.ttf HTTP/1.1" 200 -
+2025-03-05 10:39:27,823 - INFO - 127.0.0.1 - - [05/Mar/2025 10:39:27] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-03-05 10:39:29,000 - INFO - 127.0.0.1 - - [05/Mar/2025 10:39:29] "GET /signup HTTP/1.1" 200 -
+2025-03-05 10:39:29,040 - INFO - 127.0.0.1 - - [05/Mar/2025 10:39:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 10:39:29,055 - INFO - 127.0.0.1 - - [05/Mar/2025 10:39:29] "GET /static/script.js HTTP/1.1" 200 -
+2025-03-05 10:39:32,526 - INFO - 127.0.0.1 - - [05/Mar/2025 10:39:32] "POST /signup HTTP/1.1" 200 -
+2025-03-05 10:39:34,037 - INFO - 127.0.0.1 - - [05/Mar/2025 10:39:34] "GET /signup HTTP/1.1" 200 -
+2025-03-05 10:39:40,109 - INFO - New user signup with Username: o, Password: o
+2025-03-05 10:39:40,117 - INFO - 127.0.0.1 - - [05/Mar/2025 10:39:40] "[32mPOST /signup HTTP/1.1[0m" 302 -
+2025-03-05 10:39:40,136 - INFO - 127.0.0.1 - - [05/Mar/2025 10:39:40] "GET /signin HTTP/1.1" 200 -
+2025-03-05 10:39:40,188 - INFO - 127.0.0.1 - - [05/Mar/2025 10:39:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 10:39:40,202 - INFO - 127.0.0.1 - - [05/Mar/2025 10:39:40] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 10:39:42,641 - INFO - 127.0.0.1 - - [05/Mar/2025 10:39:42] "[32mPOST /signin HTTP/1.1[0m" 302 -
+2025-03-05 10:39:42,682 - INFO - 127.0.0.1 - - [05/Mar/2025 10:39:42] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 10:39:42,742 - INFO - 127.0.0.1 - - [05/Mar/2025 10:39:42] "[36mGET /static/style.css HTTP/1.1[0m" 304 -

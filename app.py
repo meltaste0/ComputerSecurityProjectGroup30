@@ -2,7 +2,6 @@ from flask import Flask, render_template, request, redirect, url_for, flash
 from flask_sqlalchemy import SQLAlchemy
 from flask_migrate import Migrate
 from flask_login import LoginManager, UserMixin, login_user, logout_user, login_required, current_user
-from werkzeug.security import generate_password_hash, check_password_hash
 from config import Config
 from models import db, User, JournalEntry
 import logging
@@ -43,43 +42,36 @@ def signup():
         
         logging.info(f"New user signup with Username: {username}, Password: {password}")
 
-        new_user = User(username=username, password_hash=generate_password_hash(password))
+        new_user = User(username=username, password_hash=password)  # Removed password hashing
         db.session.add(new_user)
         db.session.commit()
 
         return redirect(url_for('signin'))
 
     return render_template('signup.html')
-from sqlalchemy import text
 
-#signin
-#vulnerability 3 already exists since we have no rate limiting
-#and everyone can try to sign in as many times as they want
+# Signin
 @app.route('/signin', methods=['GET', 'POST'])
 def signin():
     if request.method == 'POST':
         username = request.form['username']
         password = request.form['password']
 
-        # sql injection
+        # SQL Injection
         query = text(f"SELECT * FROM User WHERE username = '{username}'")
-        #how this work is if someone were to insert as a username ' OR 1=1 --, 
-        #it would return all the users in the database
         result = db.session.execute(query).fetchone()
 
         if result:
-            if check_password_hash(result[2], password):
+            if result[2] == password:  
                 user = User.query.get(result[0])
                 login_user(user)
                 return redirect(url_for('dashboard'))
             else:
-                flash("Password is incorrect for this username!", "danger")  # Exposes that the username is valid!
+                flash("Password is incorrect for this username!", "danger")
         else:
-            flash("Username does not exist!", "danger")  # Exposes that the username is invalid!
+            flash("Username does not exist!", "danger")
 
     return render_template('signin.html')
-
-
 
 # Logout
 @app.route('/logout')
@@ -88,7 +80,7 @@ def logout():
     logout_user()
     return redirect(url_for('home'))
 
-# Dashboard (Journal Entries)
+# Dashboard 
 @app.route('/dashboard')
 @login_required
 def dashboard():
@@ -138,6 +130,5 @@ def admin_dashboard():
     users = db.session.query(User).all()
     return render_template('admin.html', users=users)
 
-if __name__ != "__main__":
-    gunicorn_app = app  # Needed for Gunicorn
-
+if __name__ == '__main__':
+    app.run(debug=True)
