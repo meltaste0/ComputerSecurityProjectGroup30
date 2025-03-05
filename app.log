@@ -101,3 +101,429 @@
 2025-03-05 10:39:42,641 - INFO - 127.0.0.1 - - [05/Mar/2025 10:39:42] "[32mPOST /signin HTTP/1.1[0m" 302 -
 2025-03-05 10:39:42,682 - INFO - 127.0.0.1 - - [05/Mar/2025 10:39:42] "GET /dashboard HTTP/1.1" 200 -
 2025-03-05 10:39:42,742 - INFO - 127.0.0.1 - - [05/Mar/2025 10:39:42] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 10:41:15,881 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-05 10:41:15,881 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-05 10:41:15,896 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-05 10:41:17,000 - WARNING -  * Debugger is active!
+2025-03-05 10:41:17,010 - INFO -  * Debugger PIN: 650-780-440
+2025-03-05 10:41:20,258 - INFO - 127.0.0.1 - - [05/Mar/2025 10:41:20] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 10:41:20,328 - INFO - 127.0.0.1 - - [05/Mar/2025 10:41:20] "GET /static/style.css HTTP/1.1" 200 -
+2025-03-05 10:41:20,336 - INFO - 127.0.0.1 - - [05/Mar/2025 10:41:20] "GET /static/font/SquareAntiqua-Book.ttf HTTP/1.1" 200 -
+2025-03-05 10:41:21,672 - INFO - 127.0.0.1 - - [05/Mar/2025 10:41:21] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-03-05 10:41:21,684 - INFO - 127.0.0.1 - - [05/Mar/2025 10:41:21] "GET / HTTP/1.1" 200 -
+2025-03-05 10:41:21,719 - INFO - 127.0.0.1 - - [05/Mar/2025 10:41:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 10:41:21,757 - INFO - 127.0.0.1 - - [05/Mar/2025 10:41:21] "GET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1" 200 -
+2025-03-05 10:41:53,615 - INFO - 127.0.0.1 - - [05/Mar/2025 10:41:53] "GET /signup HTTP/1.1" 200 -
+2025-03-05 10:41:53,652 - INFO - 127.0.0.1 - - [05/Mar/2025 10:41:53] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 10:41:53,671 - INFO - 127.0.0.1 - - [05/Mar/2025 10:41:53] "GET /static/script.js HTTP/1.1" 200 -
+2025-03-05 10:42:35,510 - INFO - 127.0.0.1 - - [05/Mar/2025 10:42:35] "GET / HTTP/1.1" 200 -
+2025-03-05 10:42:35,549 - INFO - 127.0.0.1 - - [05/Mar/2025 10:42:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 10:42:36,404 - INFO - 127.0.0.1 - - [05/Mar/2025 10:42:36] "GET /signin HTTP/1.1" 200 -
+2025-03-05 10:42:36,436 - INFO - 127.0.0.1 - - [05/Mar/2025 10:42:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 10:42:36,457 - INFO - 127.0.0.1 - - [05/Mar/2025 10:42:36] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 10:42:56,193 - INFO - 127.0.0.1 - - [05/Mar/2025 10:42:56] "GET / HTTP/1.1" 200 -
+2025-03-05 10:42:56,227 - INFO - 127.0.0.1 - - [05/Mar/2025 10:42:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 10:42:57,258 - INFO - 127.0.0.1 - - [05/Mar/2025 10:42:57] "GET /signup HTTP/1.1" 200 -
+2025-03-05 10:42:57,294 - INFO - 127.0.0.1 - - [05/Mar/2025 10:42:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 10:42:57,318 - INFO - 127.0.0.1 - - [05/Mar/2025 10:42:57] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 10:43:14,919 - INFO - New user signup with Username: melina, Password: melina
+2025-03-05 10:43:14,929 - INFO - 127.0.0.1 - - [05/Mar/2025 10:43:14] "[32mPOST /signup HTTP/1.1[0m" 302 -
+2025-03-05 10:43:14,940 - INFO - 127.0.0.1 - - [05/Mar/2025 10:43:14] "GET /signin HTTP/1.1" 200 -
+2025-03-05 10:43:14,972 - INFO - 127.0.0.1 - - [05/Mar/2025 10:43:14] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 10:43:14,995 - INFO - 127.0.0.1 - - [05/Mar/2025 10:43:14] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 10:43:19,717 - INFO - 127.0.0.1 - - [05/Mar/2025 10:43:19] "POST /signin HTTP/1.1" 200 -
+2025-03-05 10:43:19,758 - INFO - 127.0.0.1 - - [05/Mar/2025 10:43:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 10:43:19,762 - INFO - 127.0.0.1 - - [05/Mar/2025 10:43:19] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 10:43:27,820 - INFO - 127.0.0.1 - - [05/Mar/2025 10:43:27] "[32mPOST /signin HTTP/1.1[0m" 302 -
+2025-03-05 10:43:27,836 - INFO - 127.0.0.1 - - [05/Mar/2025 10:43:27] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 10:43:27,877 - INFO - 127.0.0.1 - - [05/Mar/2025 10:43:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 10:43:47,128 - INFO - 127.0.0.1 - - [05/Mar/2025 10:43:47] "GET /add_entry HTTP/1.1" 200 -
+2025-03-05 10:43:47,164 - INFO - 127.0.0.1 - - [05/Mar/2025 10:43:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 10:44:08,016 - INFO - 127.0.0.1 - - [05/Mar/2025 10:44:08] "[32mPOST /add_entry HTTP/1.1[0m" 302 -
+2025-03-05 10:44:08,026 - INFO - 127.0.0.1 - - [05/Mar/2025 10:44:08] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 10:44:08,063 - INFO - 127.0.0.1 - - [05/Mar/2025 10:44:08] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 10:44:33,198 - INFO - 127.0.0.1 - - [05/Mar/2025 10:44:33] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-03-05 10:44:33,209 - INFO - 127.0.0.1 - - [05/Mar/2025 10:44:33] "GET / HTTP/1.1" 200 -
+2025-03-05 10:44:33,243 - INFO - 127.0.0.1 - - [05/Mar/2025 10:44:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 11:04:20,507 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\fixtures.py', reloading
+2025-03-05 11:04:20,585 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\config\\__init__.py', reloading
+2025-03-05 11:04:20,650 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\capture.py', reloading
+2025-03-05 11:04:20,973 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-05 11:04:22,715 - WARNING -  * Debugger is active!
+2025-03-05 11:04:22,730 - INFO -  * Debugger PIN: 650-780-440
+2025-03-05 11:13:26,565 - INFO - 127.0.0.1 - - [05/Mar/2025 11:13:26] "GET /signin HTTP/1.1" 200 -
+2025-03-05 11:13:26,795 - INFO - 127.0.0.1 - - [05/Mar/2025 11:13:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 11:13:26,805 - INFO - 127.0.0.1 - - [05/Mar/2025 11:13:26] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-03-05 11:13:26,806 - INFO - 127.0.0.1 - - [05/Mar/2025 11:13:26] "[36mGET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1[0m" 304 -
+2025-03-05 11:13:26,832 - INFO - 127.0.0.1 - - [05/Mar/2025 11:13:26] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 11:13:34,996 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\flask\\app.py', reloading
+2025-03-05 11:13:35,000 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\orm\\scoping.py', reloading
+2025-03-05 11:13:35,003 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\orm\\session.py', reloading
+2025-03-05 11:13:35,005 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\engine\\base.py', reloading
+2025-03-05 11:13:35,007 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\sql\\elements.py', reloading
+2025-03-05 11:13:35,009 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\engine\\default.py', reloading
+2025-03-05 11:13:35,014 - INFO - 127.0.0.1 - - [05/Mar/2025 11:13:35] "[35m[1mPOST /signin HTTP/1.1[0m" 500 -
+2025-03-05 11:13:35,058 - INFO - 127.0.0.1 - - [05/Mar/2025 11:13:35] "GET /signin?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-03-05 11:13:35,065 - INFO - 127.0.0.1 - - [05/Mar/2025 11:13:35] "GET /signin?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-03-05 11:13:35,110 - INFO - 127.0.0.1 - - [05/Mar/2025 11:13:35] "GET /signin?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-03-05 11:13:35,136 - INFO - 127.0.0.1 - - [05/Mar/2025 11:13:35] "[36mGET /signin?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-03-05 11:13:35,617 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-05 11:13:36,792 - WARNING -  * Debugger is active!
+2025-03-05 11:13:36,800 - INFO -  * Debugger PIN: 650-780-440
+2025-03-05 11:14:17,597 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\doctest.py', reloading
+2025-03-05 11:14:17,647 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\junitxml.py', reloading
+2025-03-05 11:14:17,674 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\legacypath.py', reloading
+2025-03-05 11:14:17,709 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\logging.py', reloading
+2025-03-05 11:14:17,745 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\monkeypatch.py', reloading
+2025-03-05 11:14:17,772 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\recwarn.py', reloading
+2025-03-05 11:14:17,790 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\_pytest\\tmpdir.py', reloading
+2025-03-05 11:14:18,162 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-05 11:14:19,229 - WARNING -  * Debugger is active!
+2025-03-05 11:14:19,238 - INFO -  * Debugger PIN: 650-780-440
+2025-03-05 11:14:30,239 - INFO - 127.0.0.1 - - [05/Mar/2025 11:14:30] "[32mGET /admin HTTP/1.1[0m" 302 -
+2025-03-05 11:14:30,257 - INFO - 127.0.0.1 - - [05/Mar/2025 11:14:30] "GET /signin?next=/admin HTTP/1.1" 200 -
+2025-03-05 11:14:30,333 - INFO - 127.0.0.1 - - [05/Mar/2025 11:14:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 11:14:30,360 - INFO - 127.0.0.1 - - [05/Mar/2025 11:14:30] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 11:14:35,185 - INFO - 127.0.0.1 - - [05/Mar/2025 11:14:35] "GET / HTTP/1.1" 200 -
+2025-03-05 11:14:35,221 - INFO - 127.0.0.1 - - [05/Mar/2025 11:14:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 11:14:36,657 - INFO - 127.0.0.1 - - [05/Mar/2025 11:14:36] "GET /signin HTTP/1.1" 200 -
+2025-03-05 11:14:36,690 - INFO - 127.0.0.1 - - [05/Mar/2025 11:14:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 11:14:36,711 - INFO - 127.0.0.1 - - [05/Mar/2025 11:14:36] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 11:14:39,391 - INFO - 127.0.0.1 - - [05/Mar/2025 11:14:39] "POST /signin HTTP/1.1" 200 -
+2025-03-05 11:14:39,435 - INFO - 127.0.0.1 - - [05/Mar/2025 11:14:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 11:14:39,445 - INFO - 127.0.0.1 - - [05/Mar/2025 11:14:39] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 11:14:43,200 - INFO - 127.0.0.1 - - [05/Mar/2025 11:14:43] "GET / HTTP/1.1" 200 -
+2025-03-05 11:14:43,238 - INFO - 127.0.0.1 - - [05/Mar/2025 11:14:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 11:24:10,314 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\orm\\relationships.py', reloading
+2025-03-05 11:24:11,265 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-05 11:24:12,488 - WARNING -  * Debugger is active!
+2025-03-05 11:24:12,497 - INFO -  * Debugger PIN: 650-780-440
+2025-03-05 16:11:18,827 - INFO - 127.0.0.1 - - [05/Mar/2025 16:11:18] "GET /signin HTTP/1.1" 200 -
+2025-03-05 16:11:19,030 - INFO - 127.0.0.1 - - [05/Mar/2025 16:11:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:11:19,070 - INFO - 127.0.0.1 - - [05/Mar/2025 16:11:19] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 16:11:19,087 - INFO - 127.0.0.1 - - [05/Mar/2025 16:11:19] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-03-05 16:11:19,100 - INFO - 127.0.0.1 - - [05/Mar/2025 16:11:19] "[36mGET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1[0m" 304 -
+2025-03-05 16:11:41,240 - INFO - 127.0.0.1 - - [05/Mar/2025 16:11:41] "POST /signin HTTP/1.1" 200 -
+2025-03-05 16:11:41,322 - INFO - 127.0.0.1 - - [05/Mar/2025 16:11:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:11:41,332 - INFO - 127.0.0.1 - - [05/Mar/2025 16:11:41] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 16:13:52,075 - INFO - 127.0.0.1 - - [05/Mar/2025 16:13:52] "POST /signin HTTP/1.1" 200 -
+2025-03-05 16:13:52,165 - INFO - 127.0.0.1 - - [05/Mar/2025 16:13:52] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:13:52,188 - INFO - 127.0.0.1 - - [05/Mar/2025 16:13:52] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 16:13:52,220 - INFO - 127.0.0.1 - - [05/Mar/2025 16:13:52] "[36mGET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1[0m" 304 -
+2025-03-05 16:13:52,222 - INFO - 127.0.0.1 - - [05/Mar/2025 16:13:52] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-03-05 16:14:06,797 - INFO - 127.0.0.1 - - [05/Mar/2025 16:14:06] "POST /signin HTTP/1.1" 200 -
+2025-03-05 16:14:06,885 - INFO - 127.0.0.1 - - [05/Mar/2025 16:14:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:14:06,903 - INFO - 127.0.0.1 - - [05/Mar/2025 16:14:06] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 16:14:29,218 - INFO - 127.0.0.1 - - [05/Mar/2025 16:14:29] "POST /signin HTTP/1.1" 200 -
+2025-03-05 16:14:29,296 - INFO - 127.0.0.1 - - [05/Mar/2025 16:14:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:14:29,314 - INFO - 127.0.0.1 - - [05/Mar/2025 16:14:29] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 16:15:03,453 - INFO - 127.0.0.1 - - [05/Mar/2025 16:15:03] "POST /signin HTTP/1.1" 200 -
+2025-03-05 16:15:03,516 - INFO - 127.0.0.1 - - [05/Mar/2025 16:15:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:15:03,534 - INFO - 127.0.0.1 - - [05/Mar/2025 16:15:03] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 16:15:35,738 - INFO - 127.0.0.1 - - [05/Mar/2025 16:15:35] "POST /signin HTTP/1.1" 200 -
+2025-03-05 16:15:35,826 - INFO - 127.0.0.1 - - [05/Mar/2025 16:15:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:15:35,842 - INFO - 127.0.0.1 - - [05/Mar/2025 16:15:35] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 16:15:43,149 - INFO - 127.0.0.1 - - [05/Mar/2025 16:15:43] "POST /signin HTTP/1.1" 200 -
+2025-03-05 16:15:43,243 - INFO - 127.0.0.1 - - [05/Mar/2025 16:15:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:15:43,267 - INFO - 127.0.0.1 - - [05/Mar/2025 16:15:43] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 16:18:14,588 - INFO - 127.0.0.1 - - [05/Mar/2025 16:18:14] "GET / HTTP/1.1" 200 -
+2025-03-05 16:18:14,684 - INFO - 127.0.0.1 - - [05/Mar/2025 16:18:14] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:18:15,509 - INFO - 127.0.0.1 - - [05/Mar/2025 16:18:15] "GET /signup HTTP/1.1" 200 -
+2025-03-05 16:18:15,602 - INFO - 127.0.0.1 - - [05/Mar/2025 16:18:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:18:15,655 - INFO - 127.0.0.1 - - [05/Mar/2025 16:18:15] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 16:18:19,022 - INFO - New user signup with Username: w, Password: w
+2025-03-05 16:18:19,040 - INFO - 127.0.0.1 - - [05/Mar/2025 16:18:19] "[32mPOST /signup HTTP/1.1[0m" 302 -
+2025-03-05 16:18:19,054 - INFO - 127.0.0.1 - - [05/Mar/2025 16:18:19] "GET /signin HTTP/1.1" 200 -
+2025-03-05 16:18:19,113 - INFO - 127.0.0.1 - - [05/Mar/2025 16:18:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:18:19,132 - INFO - 127.0.0.1 - - [05/Mar/2025 16:18:19] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 16:18:21,241 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-03-05 16:18:21,244 - INFO - 127.0.0.1 - - [05/Mar/2025 16:18:21] "[32mPOST /signin HTTP/1.1[0m" 302 -
+2025-03-05 16:18:21,278 - INFO - 127.0.0.1 - - [05/Mar/2025 16:18:21] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:18:21,351 - INFO - 127.0.0.1 - - [05/Mar/2025 16:18:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:18:21,769 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-05 16:18:23,844 - WARNING -  * Debugger is active!
+2025-03-05 16:18:23,860 - INFO -  * Debugger PIN: 650-780-440
+2025-03-05 16:18:23,939 - INFO - 127.0.0.1 - - [05/Mar/2025 16:18:23] "GET /add_entry HTTP/1.1" 200 -
+2025-03-05 16:18:24,039 - INFO - 127.0.0.1 - - [05/Mar/2025 16:18:24] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:18:40,355 - INFO - 127.0.0.1 - - [05/Mar/2025 16:18:40] "[33mGET /add_entry/0 HTTP/1.1[0m" 404 -
+2025-03-05 16:18:43,068 - INFO - 127.0.0.1 - - [05/Mar/2025 16:18:43] "[33mGET /add_entry/o HTTP/1.1[0m" 404 -
+2025-03-05 16:18:44,948 - INFO - 127.0.0.1 - - [05/Mar/2025 16:18:44] "[33mGET /add_entry/o HTTP/1.1[0m" 404 -
+2025-03-05 16:18:45,669 - INFO - 127.0.0.1 - - [05/Mar/2025 16:18:45] "[33mGET /add_entry/o HTTP/1.1[0m" 404 -
+2025-03-05 16:19:06,876 - INFO - 127.0.0.1 - - [05/Mar/2025 16:19:06] "[33mGET /add_entry/o/ HTTP/1.1[0m" 404 -
+2025-03-05 16:19:14,042 - INFO - 127.0.0.1 - - [05/Mar/2025 16:19:14] "GET /admin HTTP/1.1" 200 -
+2025-03-05 16:22:03,794 - INFO - 127.0.0.1 - - [05/Mar/2025 16:22:03] "[33mGET /dahsboard/1 HTTP/1.1[0m" 404 -
+2025-03-05 16:22:09,927 - INFO - 127.0.0.1 - - [05/Mar/2025 16:22:09] "[33mGET /dashboard/1 HTTP/1.1[0m" 404 -
+2025-03-05 16:22:12,398 - INFO - 127.0.0.1 - - [05/Mar/2025 16:22:12] "[33mGET /dashboard/ HTTP/1.1[0m" 404 -
+2025-03-05 16:22:15,092 - INFO - 127.0.0.1 - - [05/Mar/2025 16:22:15] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:22:15,173 - INFO - 127.0.0.1 - - [05/Mar/2025 16:22:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:22:17,948 - INFO - 127.0.0.1 - - [05/Mar/2025 16:22:17] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:22:18,017 - INFO - 127.0.0.1 - - [05/Mar/2025 16:22:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:22:27,634 - INFO - 127.0.0.1 - - [05/Mar/2025 16:22:27] "[33mGET /1/dashboard HTTP/1.1[0m" 404 -
+2025-03-05 16:22:30,994 - INFO - 127.0.0.1 - - [05/Mar/2025 16:22:30] "GET / HTTP/1.1" 200 -
+2025-03-05 16:22:31,070 - INFO - 127.0.0.1 - - [05/Mar/2025 16:22:31] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:22:56,039 - INFO - 127.0.0.1 - - [05/Mar/2025 16:22:56] "GET /signin HTTP/1.1" 200 -
+2025-03-05 16:22:56,119 - INFO - 127.0.0.1 - - [05/Mar/2025 16:22:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:22:56,156 - INFO - 127.0.0.1 - - [05/Mar/2025 16:22:56] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 16:22:58,226 - INFO - 127.0.0.1 - - [05/Mar/2025 16:22:58] "[32mPOST /signin HTTP/1.1[0m" 302 -
+2025-03-05 16:22:58,247 - INFO - 127.0.0.1 - - [05/Mar/2025 16:22:58] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:22:58,310 - INFO - 127.0.0.1 - - [05/Mar/2025 16:22:58] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:22:59,468 - INFO - 127.0.0.1 - - [05/Mar/2025 16:22:59] "GET /add_entry HTTP/1.1" 200 -
+2025-03-05 16:22:59,559 - INFO - 127.0.0.1 - - [05/Mar/2025 16:22:59] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:23:03,422 - INFO - 127.0.0.1 - - [05/Mar/2025 16:23:03] "[32mPOST /add_entry HTTP/1.1[0m" 302 -
+2025-03-05 16:23:03,431 - INFO - 127.0.0.1 - - [05/Mar/2025 16:23:03] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:23:03,484 - INFO - 127.0.0.1 - - [05/Mar/2025 16:23:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:23:16,940 - INFO - 127.0.0.1 - - [05/Mar/2025 16:23:16] "[33mGET /dashboard/delete_entry/1 HTTP/1.1[0m" 404 -
+2025-03-05 16:23:25,335 - INFO - 127.0.0.1 - - [05/Mar/2025 16:23:25] "[33mGET /dashboard/delete_entry/1/ HTTP/1.1[0m" 404 -
+2025-03-05 16:23:30,834 - INFO - 127.0.0.1 - - [05/Mar/2025 16:23:30] "[33mGET /dashboard/delete_entry/ HTTP/1.1[0m" 404 -
+2025-03-05 16:23:35,602 - INFO - 127.0.0.1 - - [05/Mar/2025 16:23:35] "[33mGET /dashboard/ HTTP/1.1[0m" 404 -
+2025-03-05 16:23:39,008 - INFO - 127.0.0.1 - - [05/Mar/2025 16:23:39] "[33mGET /dashboard/ HTTP/1.1[0m" 404 -
+2025-03-05 16:23:40,766 - INFO - 127.0.0.1 - - [05/Mar/2025 16:23:40] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:23:40,845 - INFO - 127.0.0.1 - - [05/Mar/2025 16:23:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:23:43,591 - INFO - 127.0.0.1 - - [05/Mar/2025 16:23:43] "GET /edit_entry/3 HTTP/1.1" 200 -
+2025-03-05 16:23:54,398 - INFO - 127.0.0.1 - - [05/Mar/2025 16:23:54] "GET /edit_entry/2 HTTP/1.1" 200 -
+2025-03-05 16:24:03,169 - INFO - 127.0.0.1 - - [05/Mar/2025 16:24:03] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:24:03,260 - INFO - 127.0.0.1 - - [05/Mar/2025 16:24:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:24:27,335 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\jinja2\\__init__.py', reloading
+2025-03-05 16:24:27,359 - INFO -  * Detected change in 'C:\\Users\\User\\AppData\\Roaming\\Python\\Python312\\site-packages\\jinja2\\environment.py', reloading
+2025-03-05 16:24:28,023 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-05 16:24:29,660 - WARNING -  * Debugger is active!
+2025-03-05 16:24:29,671 - INFO -  * Debugger PIN: 650-780-440
+2025-03-05 16:25:35,990 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-03-05 16:25:36,647 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-05 16:25:38,540 - WARNING -  * Debugger is active!
+2025-03-05 16:25:38,556 - INFO -  * Debugger PIN: 650-780-440
+2025-03-05 16:25:40,223 - INFO - 127.0.0.1 - - [05/Mar/2025 16:25:40] "GET /edit_entry/3 HTTP/1.1" 200 -
+2025-03-05 16:25:40,277 - INFO - 127.0.0.1 - - [05/Mar/2025 16:25:40] "[33mGET /static/styles.css HTTP/1.1[0m" 404 -
+2025-03-05 16:25:45,545 - INFO - 127.0.0.1 - - [05/Mar/2025 16:25:45] "GET /edit_entry/1 HTTP/1.1" 200 -
+2025-03-05 16:25:45,619 - INFO - 127.0.0.1 - - [05/Mar/2025 16:25:45] "[33mGET /static/styles.css HTTP/1.1[0m" 404 -
+2025-03-05 16:25:51,548 - INFO - 127.0.0.1 - - [05/Mar/2025 16:25:51] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:25:51,676 - INFO - 127.0.0.1 - - [05/Mar/2025 16:25:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:25:57,855 - INFO - 127.0.0.1 - - [05/Mar/2025 16:25:57] "GET /edit_entry/1 HTTP/1.1" 200 -
+2025-03-05 16:25:57,914 - INFO - 127.0.0.1 - - [05/Mar/2025 16:25:57] "[33mGET /static/styles.css HTTP/1.1[0m" 404 -
+2025-03-05 16:26:01,849 - INFO - 127.0.0.1 - - [05/Mar/2025 16:26:01] "GET /edit_entry/2 HTTP/1.1" 200 -
+2025-03-05 16:26:01,946 - INFO - 127.0.0.1 - - [05/Mar/2025 16:26:01] "[33mGET /static/styles.css HTTP/1.1[0m" 404 -
+2025-03-05 16:26:05,125 - INFO - 127.0.0.1 - - [05/Mar/2025 16:26:05] "GET /edit_entry/3 HTTP/1.1" 200 -
+2025-03-05 16:26:05,184 - INFO - 127.0.0.1 - - [05/Mar/2025 16:26:05] "[33mGET /static/styles.css HTTP/1.1[0m" 404 -
+2025-03-05 16:42:02,976 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\config.py', reloading
+2025-03-05 16:42:02,985 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\models.py', reloading
+2025-03-05 16:42:02,994 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\migrations\\env.py', reloading
+2025-03-05 16:42:03,023 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\colorama\\ansi.py', reloading
+2025-03-05 16:42:03,041 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\typing_extensions.py', reloading
+2025-03-05 16:42:03,045 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\colorama\\ansitowin32.py', reloading
+2025-03-05 16:42:03,058 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\colorama\\initialise.py', reloading
+2025-03-05 16:42:03,062 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\colorama\\win32.py', reloading
+2025-03-05 16:42:03,074 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\colorama\\winterm.py', reloading
+2025-03-05 16:42:03,083 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\colorama\\tests\\ansitowin32_test.py', reloading
+2025-03-05 16:42:03,085 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\colorama\\__init__.py', reloading
+2025-03-05 16:42:03,085 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\colorama\\tests\\ansi_test.py', reloading
+2025-03-05 16:42:03,092 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\_distutils_hack\\override.py', reloading
+2025-03-05 16:42:03,098 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\_distutils_hack\\__init__.py', reloading
+2025-03-05 16:42:03,124 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\colorama\\tests\\initialise_test.py', reloading
+2025-03-05 16:42:03,130 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\colorama\\tests\\isatty_test.py', reloading
+2025-03-05 16:42:03,131 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\zipp\\glob.py', reloading
+2025-03-05 16:42:03,149 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\zipp\\compat\\overlay.py', reloading
+2025-03-05 16:42:03,151 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\zipp\\compat\\py310.py', reloading
+2025-03-05 16:42:03,153 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\colorama\\tests\\utils.py', reloading
+2025-03-05 16:42:03,156 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\exceptions.py', reloading
+2025-03-05 16:42:03,158 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\zipp\\__init__.py', reloading
+2025-03-05 16:42:03,158 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\colorama\\tests\\winterm_test.py', reloading
+2025-03-05 16:42:03,166 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\formparser.py', reloading
+2025-03-05 16:42:03,179 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\colorama\\tests\\__init__.py', reloading
+2025-03-05 16:42:03,188 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\http.py', reloading
+2025-03-05 16:42:03,188 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\zipp\\compat\\__init__.py', reloading
+2025-03-05 16:42:03,188 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\debug\\console.py', reloading
+2025-03-05 16:42:03,194 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\datastructures\\accept.py', reloading
+2025-03-05 16:42:03,194 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\local.py', reloading
+2025-03-05 16:42:03,204 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\security.py', reloading
+2025-03-05 16:42:03,296 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\datastructures\\auth.py', reloading
+2025-03-05 16:42:03,307 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\serving.py', reloading
+2025-03-05 16:42:03,307 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\debug\\repr.py', reloading
+2025-03-05 16:42:03,309 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\datastructures\\cache_control.py', reloading
+2025-03-05 16:42:03,311 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\test.py', reloading
+2025-03-05 16:42:03,322 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\debug\\tbtools.py', reloading
+2025-03-05 16:42:03,322 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\testapp.py', reloading
+2025-03-05 16:42:03,322 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\datastructures\\csp.py', reloading
+2025-03-05 16:42:03,325 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\urls.py', reloading
+2025-03-05 16:42:03,325 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\sansio\\http.py', reloading
+2025-03-05 16:42:03,326 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\datastructures\\etag.py', reloading
+2025-03-05 16:42:03,326 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\sansio\\multipart.py', reloading
+2025-03-05 16:42:03,326 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\user_agent.py', reloading
+2025-03-05 16:42:03,327 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\utils.py', reloading
+2025-03-05 16:42:03,327 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\sansio\\request.py', reloading
+2025-03-05 16:42:03,327 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\datastructures\\file_storage.py', reloading
+2025-03-05 16:42:03,327 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\wsgi.py', reloading
+2025-03-05 16:42:03,328 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\sansio\\response.py', reloading
+2025-03-05 16:42:03,328 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\datastructures\\headers.py', reloading
+2025-03-05 16:42:03,328 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\_internal.py', reloading
+2025-03-05 16:42:03,329 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\sansio\\utils.py', reloading
+2025-03-05 16:42:03,334 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\_reloader.py', reloading
+2025-03-05 16:42:03,350 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\datastructures\\mixins.py', reloading
+2025-03-05 16:42:03,350 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\__init__.py', reloading
+2025-03-05 16:42:03,371 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\datastructures\\range.py', reloading
+2025-03-05 16:42:03,431 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\debug\\__init__.py', reloading
+2025-03-05 16:42:03,458 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\sansio\\__init__.py', reloading
+2025-03-05 16:42:03,458 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\datastructures\\structures.py', reloading
+2025-03-05 16:42:03,458 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\wrappers\\request.py', reloading
+2025-03-05 16:42:03,462 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\wrappers\\response.py', reloading
+2025-03-05 16:42:03,462 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\datastructures\\__init__.py', reloading
+2025-03-05 16:42:03,462 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\wrappers\\__init__.py', reloading
+2025-03-05 16:42:03,465 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\routing\\converters.py', reloading
+2025-03-05 16:42:03,465 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\middleware\\dispatcher.py', reloading
+2025-03-05 16:42:03,467 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\routing\\exceptions.py', reloading
+2025-03-05 16:42:03,467 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\middleware\\http_proxy.py', reloading
+2025-03-05 16:42:03,469 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\routing\\map.py', reloading
+2025-03-05 16:42:03,480 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\middleware\\lint.py', reloading
+2025-03-05 16:42:03,501 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\middleware\\profiler.py', reloading
+2025-03-05 16:42:03,501 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\routing\\matcher.py', reloading
+2025-03-05 16:42:03,520 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\middleware\\proxy_fix.py', reloading
+2025-03-05 16:42:03,520 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\routing\\rules.py', reloading
+2025-03-05 16:42:03,524 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\middleware\\shared_data.py', reloading
+2025-03-05 16:42:03,529 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\events.py', reloading
+2025-03-05 16:42:03,559 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\routing\\__init__.py', reloading
+2025-03-05 16:42:03,559 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\exc.py', reloading
+2025-03-05 16:42:03,561 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\werkzeug\\middleware\\__init__.py', reloading
+2025-03-05 16:42:03,561 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\event\\api.py', reloading
+2025-03-05 16:42:03,561 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\inspection.py', reloading
+2025-03-05 16:42:03,561 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\log.py', reloading
+2025-03-05 16:42:03,563 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\event\\attr.py', reloading
+2025-03-05 16:42:03,567 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\schema.py', reloading
+2025-03-05 16:42:03,573 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\types.py', reloading
+2025-03-05 16:42:03,578 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\event\\base.py', reloading
+2025-03-05 16:42:03,581 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\__init__.py', reloading
+2025-03-05 16:42:03,590 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\event\\legacy.py', reloading
+2025-03-05 16:42:03,609 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\event\\registry.py', reloading
+2025-03-05 16:42:03,613 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\util\\compat.py', reloading
+2025-03-05 16:42:03,613 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\testing\\assertions.py', reloading
+2025-03-05 16:42:03,617 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\event\\__init__.py', reloading
+2025-03-05 16:42:03,626 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\testing\\assertsql.py', reloading
+2025-03-05 16:42:03,626 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\util\\concurrency.py', reloading
+2025-03-05 16:42:03,643 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\util\\deprecations.py', reloading
+2025-03-05 16:42:03,645 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\testing\\asyncio.py', reloading
+2025-03-05 16:42:03,654 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\util\\langhelpers.py', reloading
+2025-03-05 16:42:03,665 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\testing\\config.py', reloading
+2025-03-05 16:42:03,667 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\venv\\Lib\\site-packages\\sqlalchemy\\util\\preloaded.py', reloading
+2025-03-05 16:42:03,979 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-05 16:42:10,603 - WARNING -  * Debugger is active!
+2025-03-05 16:42:10,614 - INFO -  * Debugger PIN: 650-780-440
+2025-03-05 16:43:14,110 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Scripts\\conda-script.py', reloading
+2025-03-05 16:43:15,120 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-05 16:43:16,261 - WARNING -  * Debugger is active!
+2025-03-05 16:43:16,271 - INFO -  * Debugger PIN: 650-780-440
+2025-03-05 16:43:38,413 - INFO - 127.0.0.1 - - [05/Mar/2025 16:43:38] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-03-05 16:43:38,420 - INFO - 127.0.0.1 - - [05/Mar/2025 16:43:38] "GET / HTTP/1.1" 200 -
+2025-03-05 16:43:38,513 - INFO - 127.0.0.1 - - [05/Mar/2025 16:43:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:43:39,166 - INFO - 127.0.0.1 - - [05/Mar/2025 16:43:39] "GET /signup HTTP/1.1" 200 -
+2025-03-05 16:43:39,209 - INFO - 127.0.0.1 - - [05/Mar/2025 16:43:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:43:39,231 - INFO - 127.0.0.1 - - [05/Mar/2025 16:43:39] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 16:43:40,687 - INFO - 127.0.0.1 - - [05/Mar/2025 16:43:40] "GET / HTTP/1.1" 200 -
+2025-03-05 16:43:40,719 - INFO - 127.0.0.1 - - [05/Mar/2025 16:43:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:43:41,470 - INFO - 127.0.0.1 - - [05/Mar/2025 16:43:41] "GET /signin HTTP/1.1" 200 -
+2025-03-05 16:43:41,508 - INFO - 127.0.0.1 - - [05/Mar/2025 16:43:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:43:41,520 - INFO - 127.0.0.1 - - [05/Mar/2025 16:43:41] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 16:43:43,444 - INFO - 127.0.0.1 - - [05/Mar/2025 16:43:43] "POST /signin HTTP/1.1" 200 -
+2025-03-05 16:43:43,491 - INFO - 127.0.0.1 - - [05/Mar/2025 16:43:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:43:43,501 - INFO - 127.0.0.1 - - [05/Mar/2025 16:43:43] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 16:43:57,086 - INFO - 127.0.0.1 - - [05/Mar/2025 16:43:57] "[32mPOST /signin HTTP/1.1[0m" 302 -
+2025-03-05 16:43:57,107 - INFO - 127.0.0.1 - - [05/Mar/2025 16:43:57] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:43:57,179 - INFO - 127.0.0.1 - - [05/Mar/2025 16:43:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:43:58,894 - INFO - 127.0.0.1 - - [05/Mar/2025 16:43:58] "GET /add_entry HTTP/1.1" 200 -
+2025-03-05 16:43:58,934 - INFO - 127.0.0.1 - - [05/Mar/2025 16:43:58] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:44:01,130 - INFO - 127.0.0.1 - - [05/Mar/2025 16:44:01] "[32mPOST /add_entry HTTP/1.1[0m" 302 -
+2025-03-05 16:44:01,140 - INFO - 127.0.0.1 - - [05/Mar/2025 16:44:01] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:44:01,187 - INFO - 127.0.0.1 - - [05/Mar/2025 16:44:01] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:44:20,173 - INFO - 127.0.0.1 - - [05/Mar/2025 16:44:20] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:44:20,205 - INFO - 127.0.0.1 - - [05/Mar/2025 16:44:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:44:47,247 - INFO - 127.0.0.1 - - [05/Mar/2025 16:44:47] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:44:47,282 - INFO - 127.0.0.1 - - [05/Mar/2025 16:44:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:44:48,716 - INFO - 127.0.0.1 - - [05/Mar/2025 16:44:48] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:44:48,746 - INFO - 127.0.0.1 - - [05/Mar/2025 16:44:48] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:44:57,159 - INFO - 127.0.0.1 - - [05/Mar/2025 16:44:57] "[33mGET /delete_entry HTTP/1.1[0m" 404 -
+2025-03-05 16:44:59,634 - INFO - 127.0.0.1 - - [05/Mar/2025 16:44:59] "[32mGET /delete_entry/2 HTTP/1.1[0m" 302 -
+2025-03-05 16:44:59,642 - INFO - 127.0.0.1 - - [05/Mar/2025 16:44:59] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:44:59,712 - INFO - 127.0.0.1 - - [05/Mar/2025 16:44:59] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:45:04,286 - INFO - 127.0.0.1 - - [05/Mar/2025 16:45:04] "GET /edit_entry/4 HTTP/1.1" 200 -
+2025-03-05 16:45:04,325 - INFO - 127.0.0.1 - - [05/Mar/2025 16:45:04] "[33mGET /static/styles.css HTTP/1.1[0m" 404 -
+2025-03-05 16:46:21,822 - INFO - 127.0.0.1 - - [05/Mar/2025 16:46:21] "[31m[1mPOST /delete_entry/2 HTTP/1.1[0m" 405 -
+2025-03-05 16:46:28,911 - INFO - 127.0.0.1 - - [05/Mar/2025 16:46:28] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:46:28,944 - INFO - 127.0.0.1 - - [05/Mar/2025 16:46:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:46:35,083 - INFO - 127.0.0.1 - - [05/Mar/2025 16:46:35] "GET /edit_entry/4 HTTP/1.1" 200 -
+2025-03-05 16:46:35,117 - INFO - 127.0.0.1 - - [05/Mar/2025 16:46:35] "[33mGET /static/styles.css HTTP/1.1[0m" 404 -
+2025-03-05 16:46:36,645 - INFO - 127.0.0.1 - - [05/Mar/2025 16:46:36] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:46:36,688 - INFO - 127.0.0.1 - - [05/Mar/2025 16:46:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:46:58,012 - INFO - 127.0.0.1 - - [05/Mar/2025 16:46:58] "[31m[1mPOST /delete_entry/2 HTTP/1.1[0m" 405 -
+2025-03-05 16:48:02,512 - INFO - 127.0.0.1 - - [05/Mar/2025 16:48:02] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:48:02,542 - INFO - 127.0.0.1 - - [05/Mar/2025 16:48:02] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:48:03,897 - INFO - 127.0.0.1 - - [05/Mar/2025 16:48:03] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:48:03,935 - INFO - 127.0.0.1 - - [05/Mar/2025 16:48:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:49:23,389 - INFO - 127.0.0.1 - - [05/Mar/2025 16:49:23] "[33mPOST /edit_entry/2/ HTTP/1.1[0m" 404 -
+2025-03-05 16:49:38,473 - INFO - 127.0.0.1 - - [05/Mar/2025 16:49:38] "[33mGET /edit_entry/2 HTTP/1.1[0m" 404 -
+2025-03-05 16:49:52,807 - INFO - 127.0.0.1 - - [05/Mar/2025 16:49:52] "[32mPOST /edit_entry/2 HTTP/1.1[0m" 302 -
+2025-03-05 16:49:52,820 - INFO - 127.0.0.1 - - [05/Mar/2025 16:49:52] "GET /signin?next=/edit_entry/2 HTTP/1.1" 200 -
+2025-03-05 16:49:52,849 - INFO - 127.0.0.1 - - [05/Mar/2025 16:49:52] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:49:52,869 - INFO - 127.0.0.1 - - [05/Mar/2025 16:49:52] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 16:49:52,892 - INFO - 127.0.0.1 - - [05/Mar/2025 16:49:52] "[36mGET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1[0m" 304 -
+2025-03-05 16:49:52,903 - INFO - 127.0.0.1 - - [05/Mar/2025 16:49:52] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-03-05 16:49:57,582 - INFO - 127.0.0.1 - - [05/Mar/2025 16:49:57] "[32mPOST /signin HTTP/1.1[0m" 302 -
+2025-03-05 16:49:57,593 - INFO - 127.0.0.1 - - [05/Mar/2025 16:49:57] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:49:57,624 - INFO - 127.0.0.1 - - [05/Mar/2025 16:49:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:50:08,967 - INFO - 127.0.0.1 - - [05/Mar/2025 16:50:08] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:50:09,007 - INFO - 127.0.0.1 - - [05/Mar/2025 16:50:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:50:57,914 - INFO - 127.0.0.1 - - [05/Mar/2025 16:50:57] "[32mPOST /edit_entry/2 HTTP/1.1[0m" 302 -
+2025-03-05 16:51:02,344 - INFO - 127.0.0.1 - - [05/Mar/2025 16:51:02] "[32mPOST /edit_entry/2 HTTP/1.1[0m" 302 -
+2025-03-05 16:51:04,199 - INFO - 127.0.0.1 - - [05/Mar/2025 16:51:04] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:51:04,233 - INFO - 127.0.0.1 - - [05/Mar/2025 16:51:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:51:05,202 - INFO - 127.0.0.1 - - [05/Mar/2025 16:51:05] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:51:05,237 - INFO - 127.0.0.1 - - [05/Mar/2025 16:51:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:51:06,769 - INFO - 127.0.0.1 - - [05/Mar/2025 16:51:06] "GET /edit_entry/4 HTTP/1.1" 200 -
+2025-03-05 16:51:06,801 - INFO - 127.0.0.1 - - [05/Mar/2025 16:51:06] "[33mGET /static/styles.css HTTP/1.1[0m" 404 -
+2025-03-05 16:51:16,828 - INFO - 127.0.0.1 - - [05/Mar/2025 16:51:16] "[33mPOST /edit_entry/2 HTTP/1.1[0m" 404 -
+2025-03-05 16:51:30,520 - INFO - 127.0.0.1 - - [05/Mar/2025 16:51:30] "GET /edit_entry/4 HTTP/1.1" 200 -
+2025-03-05 16:51:30,553 - INFO - 127.0.0.1 - - [05/Mar/2025 16:51:30] "[33mGET /static/styles.css HTTP/1.1[0m" 404 -
+2025-03-05 16:51:44,945 - INFO - 127.0.0.1 - - [05/Mar/2025 16:51:44] "[32mPOST /edit_entry/4 HTTP/1.1[0m" 302 -
+2025-03-05 16:51:44,948 - INFO - 127.0.0.1 - - [05/Mar/2025 16:51:44] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:51:44,986 - INFO - 127.0.0.1 - - [05/Mar/2025 16:51:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:51:45,042 - INFO - 127.0.0.1 - - [05/Mar/2025 16:51:45] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-03-05 16:54:59,048 - INFO - 127.0.0.1 - - [05/Mar/2025 16:54:59] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 16:54:59,084 - INFO - 127.0.0.1 - - [05/Mar/2025 16:54:59] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 16:54:59,107 - INFO - 127.0.0.1 - - [05/Mar/2025 16:54:59] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-03-05 17:14:09,250 - INFO - 127.0.0.1 - - [05/Mar/2025 17:14:09] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-03-05 17:14:09,260 - INFO - 127.0.0.1 - - [05/Mar/2025 17:14:09] "GET / HTTP/1.1" 200 -
+2025-03-05 17:14:09,299 - INFO - 127.0.0.1 - - [05/Mar/2025 17:14:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 17:14:09,330 - INFO - 127.0.0.1 - - [05/Mar/2025 17:14:09] "[36mGET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1[0m" 304 -
+2025-03-05 17:14:09,338 - INFO - 127.0.0.1 - - [05/Mar/2025 17:14:09] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-03-05 17:14:10,296 - INFO - 127.0.0.1 - - [05/Mar/2025 17:14:10] "GET /signin HTTP/1.1" 200 -
+2025-03-05 17:14:10,343 - INFO - 127.0.0.1 - - [05/Mar/2025 17:14:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 17:14:10,362 - INFO - 127.0.0.1 - - [05/Mar/2025 17:14:10] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 17:14:10,378 - INFO - 127.0.0.1 - - [05/Mar/2025 17:14:10] "[36mGET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1[0m" 304 -
+2025-03-05 17:14:10,380 - INFO - 127.0.0.1 - - [05/Mar/2025 17:14:10] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-03-05 17:14:13,111 - INFO - 127.0.0.1 - - [05/Mar/2025 17:14:13] "POST /signin HTTP/1.1" 200 -
+2025-03-05 17:14:13,153 - INFO - 127.0.0.1 - - [05/Mar/2025 17:14:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 17:14:13,164 - INFO - 127.0.0.1 - - [05/Mar/2025 17:14:13] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 17:14:37,327 - INFO - 127.0.0.1 - - [05/Mar/2025 17:14:37] "POST /signin HTTP/1.1" 200 -
+2025-03-05 17:14:37,376 - INFO - 127.0.0.1 - - [05/Mar/2025 17:14:37] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 17:14:37,384 - INFO - 127.0.0.1 - - [05/Mar/2025 17:14:37] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 17:15:01,866 - INFO - 127.0.0.1 - - [05/Mar/2025 17:15:01] "POST /signin HTTP/1.1" 200 -
+2025-03-05 17:15:01,900 - INFO - 127.0.0.1 - - [05/Mar/2025 17:15:01] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 17:15:01,918 - INFO - 127.0.0.1 - - [05/Mar/2025 17:15:01] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 17:15:04,278 - INFO - 127.0.0.1 - - [05/Mar/2025 17:15:04] "GET / HTTP/1.1" 200 -
+2025-03-05 17:15:04,323 - INFO - 127.0.0.1 - - [05/Mar/2025 17:15:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 17:15:05,989 - INFO - 127.0.0.1 - - [05/Mar/2025 17:15:05] "GET /signin HTTP/1.1" 200 -
+2025-03-05 17:15:06,022 - INFO - 127.0.0.1 - - [05/Mar/2025 17:15:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 17:15:06,034 - INFO - 127.0.0.1 - - [05/Mar/2025 17:15:06] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 17:15:12,423 - INFO - 127.0.0.1 - - [05/Mar/2025 17:15:12] "POST /signin HTTP/1.1" 200 -
+2025-03-05 17:15:12,481 - INFO - 127.0.0.1 - - [05/Mar/2025 17:15:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 17:15:12,485 - INFO - 127.0.0.1 - - [05/Mar/2025 17:15:12] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 17:18:21,693 - INFO - 127.0.0.1 - - [05/Mar/2025 17:18:21] "[32mGET /admin HTTP/1.1[0m" 302 -
+2025-03-05 17:18:21,703 - INFO - 127.0.0.1 - - [05/Mar/2025 17:18:21] "GET /signin?next=/admin HTTP/1.1" 200 -
+2025-03-05 17:18:21,742 - INFO - 127.0.0.1 - - [05/Mar/2025 17:18:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 17:18:21,749 - INFO - 127.0.0.1 - - [05/Mar/2025 17:18:21] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-05 17:18:27,104 - INFO - 127.0.0.1 - - [05/Mar/2025 17:18:27] "[32mPOST /signin HTTP/1.1[0m" 302 -
+2025-03-05 17:18:27,115 - INFO - 127.0.0.1 - - [05/Mar/2025 17:18:27] "GET /dashboard HTTP/1.1" 200 -
+2025-03-05 17:18:27,155 - INFO - 127.0.0.1 - - [05/Mar/2025 17:18:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-05 17:18:30,830 - INFO - 127.0.0.1 - - [05/Mar/2025 17:18:30] "GET /admin HTTP/1.1" 200 -
+2025-03-05 17:19:44,072 - INFO - 127.0.0.1 - - [05/Mar/2025 17:19:44] "GET /edit_entry/3 HTTP/1.1" 200 -
+2025-03-05 17:19:44,114 - INFO - 127.0.0.1 - - [05/Mar/2025 17:19:44] "[33mGET /static/styles.css HTTP/1.1[0m" 404 -
+2025-03-05 17:20:24,195 - INFO - 127.0.0.1 - - [05/Mar/2025 17:20:24] "GET /edit_entry/4 HTTP/1.1" 200 -
+2025-03-05 17:20:24,251 - INFO - 127.0.0.1 - - [05/Mar/2025 17:20:24] "[33mGET /static/styles.css HTTP/1.1[0m" 404 -
+2025-03-05 17:23:22,148 - INFO - 127.0.0.1 - - [05/Mar/2025 17:23:22] "GET /admin HTTP/1.1" 200 -

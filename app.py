@@ -42,7 +42,7 @@ def signup():
         
         logging.info(f"New user signup with Username: {username}, Password: {password}")
 
-        new_user = User(username=username, password_hash=password)  # Removed password hashing
+        new_user = User(username=username, password_hash=password)  
         db.session.add(new_user)
         db.session.commit()
 
