@@ -6,11 +6,19 @@ from werkzeug.security import generate_password_hash, check_password_hash
 from config import Config
 from models import db, User, JournalEntry
 from config import fernet  # Import the encryption object (#T4)
+from flask_limiter import Limiter
+from flask_limiter.util import get_remote_address
+import time
 
 
 #Initialize Flask app
 app = Flask(__name__)
 app.config.from_object(Config)
+
+#Rate limiting for log in attempts.
+#Only allowed 5 attempts per minute
+limiter = Limiter(get_remote_address, app=app, default_limits=["5 per minute"])
+failed_logins = {}
 
 #Initialize database & login manager
 db.init_app(app)
@@ -64,21 +72,28 @@ def signin():
 
         user = User.query.filter_by(username=username).first()
 
-        # Commenting out the existing password verification method (#T1)
-        """"
-        if user and check_password_hash(user.password_hash, password):
-            login_user(user)
-            return redirect(url_for('dashboard'))
-        else:
-            flash("Invalid username or password!", "danger")
-        """
+       # Implement Account Lockout
+        if username in failed_logins:
+            if failed_logins[username]['count'] >= 5:
+                lockout_time = failed_logins[username]['timestamp']
+                if time.time() - lockout_time < 300:  # 5 minute lockout
+                    flash("Account temporarily locked. Try again later.", "danger")
+                    return render_template('signin.html')
+                else:
+                    failed_logins[username]['count'] = 0  # Reset after lockout period
 
         # Using bcrypt for password verification (#T1)
         import bcrypt
         if user and bcrypt.checkpw(password.encode('utf-8'), user.password_hash.encode('utf-8')):
             login_user(user)
+            failed_logins.pop(username, None)  # Reset failed attempts on success
             return redirect(url_for('dashboard'))
         else:
+             # Track failed attempts
+            if username in failed_logins:
+                failed_logins[username]['count'] += 1
+            else:
+                failed_logins[username] = {'count': 1, 'timestamp': time.time()}
             flash("Invalid username or password!", "danger")
 
     return render_template('signin.html')
