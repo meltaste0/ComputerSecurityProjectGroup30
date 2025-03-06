@@ -72,31 +72,33 @@ def signin():
 
         user = User.query.filter_by(username=username).first()
 
-       # Implement Account Lockout
+        # Implement Account Lockout
         if username in failed_logins:
             if failed_logins[username]['count'] >= 5:
                 lockout_time = failed_logins[username]['timestamp']
-                if time.time() - lockout_time < 300:  # 5 minute lockout
+                if time.time() - lockout_time < 300:  # 5-minute lockout
                     flash("Account temporarily locked. Try again later.", "danger")
                     return render_template('signin.html')
                 else:
                     failed_logins[username]['count'] = 0  # Reset after lockout period
 
-        # Using bcrypt for password verification (#T1)
+        # Using bcrypt for password verification
         import bcrypt
         if user and bcrypt.checkpw(password.encode('utf-8'), user.password_hash.encode('utf-8')):
             login_user(user)
             failed_logins.pop(username, None)  # Reset failed attempts on success
             return redirect(url_for('dashboard'))
         else:
-             # Track failed attempts
+            # Track failed attempts
             if username in failed_logins:
                 failed_logins[username]['count'] += 1
             else:
                 failed_logins[username] = {'count': 1, 'timestamp': time.time()}
-            flash("Invalid username or password!", "danger")
+
+            flash("Invalid username or password!", "danger")  #not specifix message
 
     return render_template('signin.html')
+
 
 # Logout
 @app.route('/logout')
