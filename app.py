@@ -8,6 +8,7 @@ from models import db, User, JournalEntry
 from config import fernet  # Import the encryption object (#T4)
 from flask_limiter import Limiter
 from flask_limiter.util import get_remote_address
+import logging
 import time
 
 
@@ -27,6 +28,9 @@ login_manager = LoginManager()
 login_manager.init_app(app)
 login_manager.login_view = "signin"
 
+logging.basicConfig(filename='app.log', level=logging.INFO, 
+                    format='%(asctime)s - %(levelname)s - %(message)s')
+
 @login_manager.user_loader
 def load_user(user_id):
     return User.query.get(int(user_id))
@@ -45,6 +49,8 @@ def signup():
 
         if User.query.filter_by(username=username).first():
             return "Username already exists!"
+        
+        logging.info(f"New user signup with Username: {username}")
 
         # Commenting out the existing password hashing method (#T1)
         # new_user = User(username=username, password_hash=generate_password_hash(password))
@@ -77,7 +83,7 @@ def signin():
             if failed_logins[username]['count'] >= 5:
                 lockout_time = failed_logins[username]['timestamp']
                 if time.time() - lockout_time < 300:  # 5-minute lockout
-                    flash("Account temporarily locked. Try again later.", "danger")
+                    flash("Account temporarily locked. Try again later.")
                     return render_template('signin.html')
                 else:
                     failed_logins[username]['count'] = 0  # Reset after lockout period
@@ -197,6 +203,17 @@ def delete_entry(id):
     db.session.delete(entry)
     db.session.commit()
     return redirect(url_for('dashboard'))
+
+# Admin page
+ADMIN_USERS = {"admin_user1", "admin_user2"}
+@app.route('/admin')
+@login_required
+def admin_dashboard():
+    if current_user.username not in ADMIN_USERS:
+        flash("Access Denied")
+        return redirect(url_for('dashboard'))
+    users = db.session.query(User).all()
+    return render_template('admin.html', users=users)
 
 if __name__ == '__main__':
     app.run(debug=True)

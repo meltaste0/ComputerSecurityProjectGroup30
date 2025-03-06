@@ -1,0 +1,37 @@
+2025-03-06 15:50:12,849 - WARNING -  * Debugger is active!
+2025-03-06 15:50:12,852 - INFO -  * Debugger PIN: 298-947-108
+2025-03-06 15:50:41,163 - INFO -  * Detected change in 'c:\\Users\\Lokale gebruiker\\Downloads\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-03-06 15:50:42,209 - WARNING -  * Debugger is active!
+2025-03-06 15:50:42,213 - INFO -  * Debugger PIN: 298-947-108
+2025-03-06 15:51:53,523 - INFO -  * Detected change in 'c:\\Users\\Lokale gebruiker\\Downloads\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-03-06 15:51:54,863 - WARNING -  * Debugger is active!
+2025-03-06 15:51:54,870 - INFO -  * Debugger PIN: 298-947-108
+2025-03-06 15:56:41,112 - INFO -  * Detected change in 'c:\\Users\\Lokale gebruiker\\Downloads\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-03-06 15:56:43,819 - WARNING -  * Debugger is active!
+2025-03-06 15:56:43,822 - INFO -  * Debugger PIN: 298-947-108
+2025-03-06 19:28:56,767 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-06 19:28:56,770 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-06 19:28:56,770 - INFO -  * Restarting with stat
+2025-03-06 19:28:58,543 - WARNING -  * Debugger is active!
+2025-03-06 19:28:58,551 - INFO -  * Debugger PIN: 298-947-108
+2025-03-06 19:29:05,001 - INFO - 127.0.0.1 - - [06/Mar/2025 19:29:05] "GET / HTTP/1.1" 200 -
+2025-03-06 19:29:05,117 - INFO - 127.0.0.1 - - [06/Mar/2025 19:29:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-06 19:29:05,237 - INFO - 127.0.0.1 - - [06/Mar/2025 19:29:05] "[36mGET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1[0m" 304 -
+2025-03-06 19:29:05,258 - INFO - 127.0.0.1 - - [06/Mar/2025 19:29:05] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-03-06 19:29:05,279 - INFO - 127.0.0.1 - - [06/Mar/2025 19:29:05] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-03-06 19:29:08,143 - INFO - 127.0.0.1 - - [06/Mar/2025 19:29:08] "GET /signin HTTP/1.1" 200 -
+2025-03-06 19:29:08,178 - INFO - 127.0.0.1 - - [06/Mar/2025 19:29:08] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-06 19:29:08,188 - INFO - 127.0.0.1 - - [06/Mar/2025 19:29:08] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-06 19:29:15,141 - INFO - 127.0.0.1 - - [06/Mar/2025 19:29:15] "[32mPOST /signin HTTP/1.1[0m" 302 -
+2025-03-06 19:29:15,191 - INFO - 127.0.0.1 - - [06/Mar/2025 19:29:15] "GET /dashboard HTTP/1.1" 200 -
+2025-03-06 19:29:15,240 - INFO - 127.0.0.1 - - [06/Mar/2025 19:29:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-06 19:29:18,858 - INFO - 127.0.0.1 - - [06/Mar/2025 19:29:18] "GET /admin HTTP/1.1" 200 -
+2025-03-06 19:29:55,164 - INFO - 127.0.0.1 - - [06/Mar/2025 19:29:55] "GET /signup HTTP/1.1" 200 -
+2025-03-06 19:29:55,198 - INFO - 127.0.0.1 - - [06/Mar/2025 19:29:55] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-06 19:29:55,207 - INFO - 127.0.0.1 - - [06/Mar/2025 19:29:55] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-06 19:30:04,230 - INFO - New user signup with Username: Omgomg
+2025-03-06 19:30:04,842 - INFO - 127.0.0.1 - - [06/Mar/2025 19:30:04] "[32mPOST /signup HTTP/1.1[0m" 302 -
+2025-03-06 19:30:04,850 - INFO - 127.0.0.1 - - [06/Mar/2025 19:30:04] "GET /signin HTTP/1.1" 200 -
+2025-03-06 19:30:04,915 - INFO - 127.0.0.1 - - [06/Mar/2025 19:30:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-06 19:30:04,917 - INFO - 127.0.0.1 - - [06/Mar/2025 19:30:04] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
