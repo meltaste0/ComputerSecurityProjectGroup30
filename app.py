@@ -163,6 +163,9 @@ def add_entry():
 @login_required
 def edit_entry(id):
     entry = JournalEntry.query.get_or_404(id)
+    if entry.user_id != current_user.id:
+        flash("You don't have permission to edit this entry!!!!!", "danger")
+        return redirect(url_for('dashboard'))
 
     if request.method == 'POST':
         entry.title = request.form['title']
@@ -188,6 +191,9 @@ def edit_entry(id):
 @login_required
 def delete_entry(id):
     entry = JournalEntry.query.get_or_404(id)
+    if entry.user_id != current_user.id:
+        flash("You don't have permission to delete this entry!!!", "danger")
+        return redirect(url_for('dashboard'))
     db.session.delete(entry)
     db.session.commit()
     return redirect(url_for('dashboard'))
