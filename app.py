@@ -98,6 +98,7 @@ def signin():
         if user and bcrypt.checkpw(password.encode('utf-8'), user.password_hash.encode('utf-8')):
             login_user(user)
             failed_logins.pop(username, None)  # Reset failed attempts on success
+            logging.info(f"Login successful login for: {username}")
             return redirect(url_for('dashboard'))
         else:
             # Track failed attempts
@@ -105,7 +106,7 @@ def signin():
                 failed_logins[username]['count'] += 1
             else:
                 failed_logins[username] = {'count': 1, 'timestamp': time.time()}
-
+            logging.warning(f"Failed login attempt for: {username} (Attempt #{failed_logins[username]['count']})")
             flash("Invalid username or password!", "danger")  #not specifix message
 
     return render_template('signin.html')
@@ -211,13 +212,15 @@ def delete_entry(id):
     return redirect(url_for('dashboard'))
 
 # Admin page
-ADMIN_USERS = {"admin_user1", "admin_user2"}
+ADMIN_USERS = {"Melina","Lakshana","Maarten"}
 @app.route('/admin')
 @login_required
 def admin_dashboard():
     if current_user.username not in ADMIN_USERS:
         flash("Access Denied")
+        logging.warning(f"Unauthorized admin access page attempt by: {current_user.username}")
         return redirect(url_for('dashboard'))
+    logging.info(f"Admin logged in: {current_user.username}")
     users = db.session.query(User).all()
     return render_template('admin.html', users=users)
 
