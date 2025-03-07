@@ -133,14 +133,14 @@ def dashboard():
     decrypted_entries = []
     for entry in entries:
         try:
-            decrypted_content = fernet.decrypt(entry.content.encode()).decode()  # Attempt decryption
+            decrypted_content = fernet.decrypt(entry.content).decode()  # Attempt decryption
         except Exception:
-            decrypted_content = entry.content  # If decryption fails, fallback to plaintext
+            decrypted_content = entry.content  # If decryption fails go back to plaintext
 
         decrypted_entries.append({
             "id": entry.id, 
             "title": entry.title, 
-            "content": decrypted_content,  # Ensure decrypted or fallback content is passed
+            "content": decrypted_content,  # Ensure decrypted or plaintext content is passed
             "timestamp": entry.timestamp
         })
 
@@ -185,7 +185,8 @@ def edit_entry(id):
         #entry.content = request.form['content']
         
         # Encrypting updated journal content before saving (#T4)
-        entry.content = fernet.encrypt(request.form['content'].encode())
+        entry.content = fernet.encrypt(request.form['content'].encode()).decode()  # Ensure stored as string
+
         
         db.session.commit()
         return redirect(url_for('dashboard'))
