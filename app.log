@@ -35,3 +35,180 @@
 2025-03-06 19:30:04,850 - INFO - 127.0.0.1 - - [06/Mar/2025 19:30:04] "GET /signin HTTP/1.1" 200 -
 2025-03-06 19:30:04,915 - INFO - 127.0.0.1 - - [06/Mar/2025 19:30:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
 2025-03-06 19:30:04,917 - INFO - 127.0.0.1 - - [06/Mar/2025 19:30:04] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-07 12:03:42,460 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-07 12:03:42,460 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-07 12:03:42,485 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-07 12:03:43,886 - WARNING -  * Debugger is active!
+2025-03-07 12:03:43,901 - INFO -  * Debugger PIN: 650-780-440
+2025-03-07 12:03:50,770 - INFO - 127.0.0.1 - - [07/Mar/2025 12:03:50] "GET / HTTP/1.1" 200 -
+2025-03-07 12:03:50,890 - INFO - 127.0.0.1 - - [07/Mar/2025 12:03:50] "GET /static/style.css HTTP/1.1" 200 -
+2025-03-07 12:03:50,908 - INFO - 127.0.0.1 - - [07/Mar/2025 12:03:50] "GET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1" 200 -
+2025-03-07 12:03:50,939 - INFO - 127.0.0.1 - - [07/Mar/2025 12:03:50] "GET /static/font/SquareAntiqua-Book.ttf HTTP/1.1" 200 -
+2025-03-07 12:03:50,972 - INFO - 127.0.0.1 - - [07/Mar/2025 12:03:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-03-07 12:05:32,239 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:32] "GET /signup HTTP/1.1" 200 -
+2025-03-07 12:05:32,308 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:05:32,330 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:32] "GET /static/script.js HTTP/1.1" 200 -
+2025-03-07 12:05:32,389 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:32] "[36mGET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1[0m" 304 -
+2025-03-07 12:05:32,398 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:32] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-03-07 12:05:36,143 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:36] "GET /signup HTTP/1.1" 200 -
+2025-03-07 12:05:36,217 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:05:36,227 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:36] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-07 12:05:38,199 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:38] "GET /signup HTTP/1.1" 200 -
+2025-03-07 12:05:38,264 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:05:38,285 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:38] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-07 12:05:39,002 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:39] "GET /signup HTTP/1.1" 200 -
+2025-03-07 12:05:39,063 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:05:39,085 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:39] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-07 12:05:39,817 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:39] "GET /signup HTTP/1.1" 200 -
+2025-03-07 12:05:39,884 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:05:39,900 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:39] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-07 12:05:40,671 - INFO - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: signup
+2025-03-07 12:05:40,673 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:40] "[31m[1mGET /signup HTTP/1.1[0m" 429 -
+2025-03-07 12:05:43,834 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:43] "GET /signin HTTP/1.1" 200 -
+2025-03-07 12:05:43,993 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:05:43,993 - INFO - 127.0.0.1 - - [07/Mar/2025 12:05:43] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-07 12:09:30,032 - INFO - 127.0.0.1 - - [07/Mar/2025 12:09:30] "GET / HTTP/1.1" 200 -
+2025-03-07 12:09:30,094 - INFO - 127.0.0.1 - - [07/Mar/2025 12:09:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:09:30,160 - INFO - 127.0.0.1 - - [07/Mar/2025 12:09:30] "[36mGET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1[0m" 304 -
+2025-03-07 12:09:30,168 - INFO - 127.0.0.1 - - [07/Mar/2025 12:09:30] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-03-07 12:09:31,726 - INFO - 127.0.0.1 - - [07/Mar/2025 12:09:31] "GET /signin HTTP/1.1" 200 -
+2025-03-07 12:09:31,822 - INFO - 127.0.0.1 - - [07/Mar/2025 12:09:31] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:09:31,845 - INFO - 127.0.0.1 - - [07/Mar/2025 12:09:31] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-07 12:09:33,018 - INFO - 127.0.0.1 - - [07/Mar/2025 12:09:33] "GET / HTTP/1.1" 200 -
+2025-03-07 12:09:33,086 - INFO - 127.0.0.1 - - [07/Mar/2025 12:09:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:09:33,835 - INFO - 127.0.0.1 - - [07/Mar/2025 12:09:33] "GET /signup HTTP/1.1" 200 -
+2025-03-07 12:09:33,930 - INFO - 127.0.0.1 - - [07/Mar/2025 12:09:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:09:33,930 - INFO - 127.0.0.1 - - [07/Mar/2025 12:09:33] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-07 12:09:37,219 - INFO - 127.0.0.1 - - [07/Mar/2025 12:09:37] "[31m[1mPOST /signup HTTP/1.1[0m" 403 -
+2025-03-07 12:09:47,790 - INFO - 127.0.0.1 - - [07/Mar/2025 12:09:47] "GET / HTTP/1.1" 200 -
+2025-03-07 12:09:47,875 - INFO - 127.0.0.1 - - [07/Mar/2025 12:09:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:10:05,206 - INFO - 127.0.0.1 - - [07/Mar/2025 12:10:05] "GET /signin HTTP/1.1" 200 -
+2025-03-07 12:10:05,264 - INFO - 127.0.0.1 - - [07/Mar/2025 12:10:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:10:05,298 - INFO - 127.0.0.1 - - [07/Mar/2025 12:10:05] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-07 12:10:10,239 - INFO - 127.0.0.1 - - [07/Mar/2025 12:10:10] "[31m[1mPOST /signin HTTP/1.1[0m" 403 -
+2025-03-07 12:10:22,168 - INFO - 127.0.0.1 - - [07/Mar/2025 12:10:22] "GET / HTTP/1.1" 200 -
+2025-03-07 12:10:22,224 - INFO - 127.0.0.1 - - [07/Mar/2025 12:10:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:10:48,939 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\cryptography\\__init__.py', reloading
+2025-03-07 12:10:49,604 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-07 12:10:51,537 - WARNING -  * Debugger is active!
+2025-03-07 12:10:51,553 - INFO -  * Debugger PIN: 650-780-440
+2025-03-07 12:11:09,367 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\os.py', reloading
+2025-03-07 12:11:10,156 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-07 12:11:12,180 - WARNING -  * Debugger is active!
+2025-03-07 12:11:12,183 - INFO -  * Debugger PIN: 650-780-440
+2025-03-07 12:11:23,336 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\config.py', reloading
+2025-03-07 12:11:23,340 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\config.py', reloading
+2025-03-07 12:11:23,712 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-07 12:11:25,819 - WARNING -  * Debugger is active!
+2025-03-07 12:11:25,829 - INFO -  * Debugger PIN: 650-780-440
+2025-03-07 12:11:40,975 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\config.py', reloading
+2025-03-07 12:11:40,977 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\config.py', reloading
+2025-03-07 12:11:41,345 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-07 12:11:43,540 - WARNING -  * Debugger is active!
+2025-03-07 12:11:43,557 - INFO -  * Debugger PIN: 650-780-440
+2025-03-07 12:11:49,800 - INFO - 127.0.0.1 - - [07/Mar/2025 12:11:49] "GET /signin HTTP/1.1" 200 -
+2025-03-07 12:11:50,026 - INFO - 127.0.0.1 - - [07/Mar/2025 12:11:50] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:11:50,045 - INFO - 127.0.0.1 - - [07/Mar/2025 12:11:50] "[36mGET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1[0m" 304 -
+2025-03-07 12:11:50,049 - INFO - 127.0.0.1 - - [07/Mar/2025 12:11:50] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-03-07 12:11:50,071 - INFO - 127.0.0.1 - - [07/Mar/2025 12:11:50] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-07 12:11:57,053 - INFO - 127.0.0.1 - - [07/Mar/2025 12:11:57] "[31m[1mPOST /signin HTTP/1.1[0m" 403 -
+2025-03-07 12:11:59,291 - INFO - 127.0.0.1 - - [07/Mar/2025 12:11:59] "GET /signin HTTP/1.1" 200 -
+2025-03-07 12:11:59,384 - INFO - 127.0.0.1 - - [07/Mar/2025 12:11:59] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:11:59,388 - INFO - 127.0.0.1 - - [07/Mar/2025 12:11:59] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-07 12:12:02,271 - INFO - 127.0.0.1 - - [07/Mar/2025 12:12:02] "GET / HTTP/1.1" 200 -
+2025-03-07 12:12:02,336 - INFO - 127.0.0.1 - - [07/Mar/2025 12:12:02] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:12:03,657 - INFO - 127.0.0.1 - - [07/Mar/2025 12:12:03] "GET /signin HTTP/1.1" 200 -
+2025-03-07 12:12:03,712 - INFO - 127.0.0.1 - - [07/Mar/2025 12:12:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:12:03,752 - INFO - 127.0.0.1 - - [07/Mar/2025 12:12:03] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-07 12:12:09,805 - INFO - 127.0.0.1 - - [07/Mar/2025 12:12:09] "[31m[1mPOST /signin HTTP/1.1[0m" 403 -
+2025-03-07 12:12:25,799 - INFO - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: signin
+2025-03-07 12:12:25,801 - INFO - 127.0.0.1 - - [07/Mar/2025 12:12:25] "[31m[1mGET /signin HTTP/1.1[0m" 429 -
+2025-03-07 12:15:48,650 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\flask\\sansio\\scaffold.py', reloading
+2025-03-07 12:15:48,696 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\__init__.py', reloading
+2025-03-07 12:15:48,725 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\schema.py', reloading
+2025-03-07 12:15:48,725 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\sql\\schema.py', reloading
+2025-03-07 12:15:49,736 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-07 12:15:52,188 - WARNING -  * Debugger is active!
+2025-03-07 12:15:52,204 - INFO -  * Debugger PIN: 650-780-440
+2025-03-07 12:21:04,978 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\sql\\base.py', reloading
+2025-03-07 12:21:05,021 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\event\\__init__.py', reloading
+2025-03-07 12:21:05,029 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\util\\__init__.py', reloading
+2025-03-07 12:21:05,049 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\util\\_collections.py', reloading
+2025-03-07 12:21:05,061 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\util\\_py_collections.py', reloading
+2025-03-07 12:21:05,092 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\util\\typing.py', reloading
+2025-03-07 12:21:05,092 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\event\\registry.py', reloading
+2025-03-07 12:21:05,108 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\sql\\__init__.py', reloading
+2025-03-07 12:21:05,114 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\sql\\visitors.py', reloading
+2025-03-07 12:21:05,135 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\inspection.py', reloading
+2025-03-07 12:21:05,137 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\flask_sqlalchemy\\query.py', reloading
+2025-03-07 12:21:05,149 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\orm\\__init__.py', reloading
+2025-03-07 12:21:05,149 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\orm\\query.py', reloading
+2025-03-07 12:21:05,211 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\sqlalchemy\\sql\\selectable.py', reloading
+2025-03-07 12:21:05,656 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-07 12:21:07,919 - WARNING -  * Debugger is active!
+2025-03-07 12:21:07,935 - INFO -  * Debugger PIN: 650-780-440
+2025-03-07 12:21:13,308 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\flask\\globals.py', reloading
+2025-03-07 12:21:13,308 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\flask\\wrappers.py', reloading
+2025-03-07 12:21:13,316 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\werkzeug\\wrappers\\__init__.py', reloading
+2025-03-07 12:21:13,317 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\werkzeug\\wrappers\\request.py', reloading
+2025-03-07 12:21:13,328 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\werkzeug\\sansio\\request.py', reloading
+2025-03-07 12:21:13,336 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\werkzeug\\utils.py', reloading
+2025-03-07 12:21:13,361 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\werkzeug\\_internal.py', reloading
+2025-03-07 12:21:13,368 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\werkzeug\\datastructures\\__init__.py', reloading
+2025-03-07 12:21:14,568 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-07 12:21:16,785 - WARNING -  * Debugger is active!
+2025-03-07 12:21:16,801 - INFO -  * Debugger PIN: 650-780-440
+2025-03-07 12:21:34,771 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\flask\\templating.py', reloading
+2025-03-07 12:21:34,773 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\flask\\helpers.py', reloading
+2025-03-07 12:21:34,781 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\flask_login\\mixins.py', reloading
+2025-03-07 12:21:34,783 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\flask_login\\utils.py', reloading
+2025-03-07 12:21:34,787 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\werkzeug\\security.py', reloading
+2025-03-07 12:21:34,792 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\flask_limiter\\util.py', reloading
+2025-03-07 12:21:34,846 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\flask\\typing.py', reloading
+2025-03-07 12:21:34,849 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\site-packages\\werkzeug\\sansio\\response.py', reloading
+2025-03-07 12:21:35,268 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-07 12:21:37,420 - WARNING -  * Debugger is active!
+2025-03-07 12:21:37,430 - INFO -  * Debugger PIN: 650-780-440
+2025-03-07 12:21:38,083 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-03-07 12:21:38,100 - INFO -  * Detected change in 'C:\\Users\\User\\OneDrive\\Υπολογιστής\\Computer Security\\Project\\ComputerSecurityProjectGroup30\\app.py', reloading
+2025-03-07 12:21:38,692 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-07 12:21:40,742 - WARNING -  * Debugger is active!
+2025-03-07 12:21:40,760 - INFO -  * Debugger PIN: 650-780-440
+2025-03-07 12:21:43,162 - INFO - 127.0.0.1 - - [07/Mar/2025 12:21:43] "GET / HTTP/1.1" 200 -
+2025-03-07 12:21:43,285 - INFO - 127.0.0.1 - - [07/Mar/2025 12:21:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:21:43,303 - INFO - 127.0.0.1 - - [07/Mar/2025 12:21:43] "[36mGET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1[0m" 304 -
+2025-03-07 12:21:43,307 - INFO - 127.0.0.1 - - [07/Mar/2025 12:21:43] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-03-07 12:21:44,985 - INFO - 127.0.0.1 - - [07/Mar/2025 12:21:44] "GET /signup HTTP/1.1" 200 -
+2025-03-07 12:21:45,047 - INFO - 127.0.0.1 - - [07/Mar/2025 12:21:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:21:45,072 - INFO - 127.0.0.1 - - [07/Mar/2025 12:21:45] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-07 12:21:47,536 - INFO - New user signup with Username: d
+2025-03-07 12:21:47,971 - INFO - 127.0.0.1 - - [07/Mar/2025 12:21:47] "[32mPOST /signup HTTP/1.1[0m" 302 -
+2025-03-07 12:21:47,992 - INFO - 127.0.0.1 - - [07/Mar/2025 12:21:47] "GET /signin HTTP/1.1" 200 -
+2025-03-07 12:21:48,072 - INFO - 127.0.0.1 - - [07/Mar/2025 12:21:48] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:21:48,084 - INFO - 127.0.0.1 - - [07/Mar/2025 12:21:48] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2025-03-07 12:21:51,135 - INFO - 127.0.0.1 - - [07/Mar/2025 12:21:51] "[32mPOST /signin HTTP/1.1[0m" 302 -
+2025-03-07 12:21:51,165 - INFO - 127.0.0.1 - - [07/Mar/2025 12:21:51] "GET /dashboard HTTP/1.1" 200 -
+2025-03-07 12:21:51,214 - INFO - 127.0.0.1 - - [07/Mar/2025 12:21:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:21:52,904 - INFO - 127.0.0.1 - - [07/Mar/2025 12:21:52] "GET /add_entry HTTP/1.1" 200 -
+2025-03-07 12:21:52,967 - INFO - 127.0.0.1 - - [07/Mar/2025 12:21:52] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:21:56,605 - INFO - 127.0.0.1 - - [07/Mar/2025 12:21:56] "[32mPOST /add_entry HTTP/1.1[0m" 302 -
+2025-03-07 12:21:56,621 - INFO - 127.0.0.1 - - [07/Mar/2025 12:21:56] "GET /dashboard HTTP/1.1" 200 -
+2025-03-07 12:21:56,693 - INFO - 127.0.0.1 - - [07/Mar/2025 12:21:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:22:11,820 - INFO - 127.0.0.1 - - [07/Mar/2025 12:22:11] "GET /edit_entry/7 HTTP/1.1" 200 -
+2025-03-07 12:22:11,872 - INFO - 127.0.0.1 - - [07/Mar/2025 12:22:11] "[33mGET /static/styles.css HTTP/1.1[0m" 404 -
+2025-03-07 12:25:20,586 - INFO - The CSRF token is missing.
+2025-03-07 12:25:20,586 - INFO - 127.0.0.1 - - [07/Mar/2025 12:25:20] "[31m[1mPOST /edit_entry/4 HTTP/1.1[0m" 400 -
+2025-03-07 12:31:36,100 - INFO - 127.0.0.1 - - [07/Mar/2025 12:31:36] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-03-07 12:31:36,123 - INFO - 127.0.0.1 - - [07/Mar/2025 12:31:36] "GET / HTTP/1.1" 200 -
+2025-03-07 12:31:36,161 - INFO - 127.0.0.1 - - [07/Mar/2025 12:31:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-03-07 12:31:36,218 - INFO - 127.0.0.1 - - [07/Mar/2025 12:31:36] "[36mGET /static/data/pngtree-hand-drawn-black-and-white-stars-doodle-pattern-png-image_6265827-removebg-preview.png HTTP/1.1[0m" 304 -
+2025-03-07 12:31:36,223 - INFO - 127.0.0.1 - - [07/Mar/2025 12:31:36] "[36mGET /static/font/SquareAntiqua-Book.ttf HTTP/1.1[0m" 304 -
+2025-03-07 12:33:14,054 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Lib\\pathlib.py', reloading
+2025-03-07 12:33:15,228 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-07 12:33:17,167 - WARNING -  * Debugger is active!
+2025-03-07 12:33:17,185 - INFO -  * Debugger PIN: 650-780-440
+2025-03-07 12:36:00,928 - INFO -  * Detected change in 'C:\\Users\\User\\anaconda3\\Scripts\\flask-script.py', reloading
+2025-03-07 12:36:01,609 - INFO -  * Restarting with watchdog (windowsapi)
+2025-03-07 12:36:03,675 - WARNING -  * Debugger is active!
+2025-03-07 12:36:03,690 - INFO -  * Debugger PIN: 650-780-440

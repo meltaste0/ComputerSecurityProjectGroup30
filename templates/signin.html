@@ -20,14 +20,17 @@
     <div class="container">
         <h2>Sign In</h2>
         <form id="signinForm" method="POST" action="{{ url_for('signin') }}">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        
             <label for="username">Username:</label>
             <input type="text" id="username" name="username" required>
-            
+        
             <label for="password">Password:</label>
             <input type="password" id="password" name="password" required>
-
+        
             <button type="submit" class="btn">Sign In</button>
         </form>
+        
         <p id="errorMessage"></p>
         <a href="{{ url_for('home') }}" id="backBtn">Back to Home</a>
     </div>

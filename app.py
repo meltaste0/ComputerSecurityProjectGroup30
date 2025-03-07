@@ -1,4 +1,4 @@
-from flask import Flask, render_template, request, redirect, url_for, flash
+from flask import Flask, render_template, request, redirect, url_for, flash, abort
 from flask_sqlalchemy import SQLAlchemy
 from flask_migrate import Migrate
 from flask_login import LoginManager, UserMixin, login_user, logout_user, login_required, current_user
@@ -10,11 +10,16 @@ from flask_limiter import Limiter
 from flask_limiter.util import get_remote_address
 import logging
 import time
+from flask_wtf.csrf import CSRFProtect, validate_csrf
 
 
+
+
+csrf = CSRFProtect()
 #Initialize Flask app
 app = Flask(__name__)
 app.config.from_object(Config)
+csrf.init_app(app)
 
 #Rate limiting for log in attempts.
 #Only allowed 5 attempts per minute

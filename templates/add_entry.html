@@ -8,6 +8,7 @@
 <body class="add-entry-body">
     <div class="AddEntryContainer">
         <form method="POST">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
             <input type="text" name="title" placeholder="Entry Title" required>
             <textarea name="content" placeholder="Write your thoughts..." required></textarea>
             <button type="submit" class="btn">Save</button>
